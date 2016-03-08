@@ -1,7 +1,5 @@
 # Compiling & Executing Datalog Programs
 
-**TODO**: Refine wording, draw flow diagrams as explanation for the various modes
-
 Soufflé provides an interpreter, a compiler, and a feedback-directed compilation infrastructure for compiling and executing Datalog programs. Profile information can be generated and visualized with a [profiling tool](profiler). The various modi how to run Soufflé is determined by the argument parameters of the souffle command. 
 
 ## Input / Output
