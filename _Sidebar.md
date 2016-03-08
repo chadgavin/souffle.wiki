@@ -1,11 +1,11 @@
-### [How to Build Souffle](build)
+[How to Build Souffle](build)
 
-### [How to Compile/Execute Datalog Programs](compile_execute)
+[How to Compile/Execute Datalog Programs](compile_execute)
 
-### [User Manual](user-manual) 
+[User Manual](user-manual) 
 
-### [Design of Souffle](Internals)
+[Design of Souffle](Internals)
 
-### [Research & Development](Ideas)
+[Research & Development](Ideas)
 
-### [Open Source Governance](governance)
+[Open Source Governance](governance)
