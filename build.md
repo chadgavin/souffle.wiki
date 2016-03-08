@@ -4,19 +4,7 @@
 
 For building and installing Souffle, following software must be installed:
 
-* Make 
-
-* Autoconf tools 
-
-* GNU G++ supporting C++11 (from version 4.8 onwards) 
-
-* Bison
-
-* Flex
-
-* DoxyGen
-
-* Java JDK
+* Make, Autoconf tools, GNU G++ supporting C++11 (from version 4.8), Bison, Flex, DoxyGen, Java JDK
 
 ### Ubuntu/Debian Packages
 
