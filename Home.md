@@ -67,6 +67,8 @@ and (2) perform the relational algebra operations on disk using a relational dat
 
 ### [Research & Development](Ideas)
 
+### [Open Source Governance](governance)
+
 #### Why the name Souffle?
 <sub>
 Soufflé  is short for Systematic, Ontological, Undiscovered Fact Finding Logic Engine. The EDB represents the
