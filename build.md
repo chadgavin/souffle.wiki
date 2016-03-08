@@ -16,17 +16,6 @@ sudo apt-get install build-essential g++ automake autoconf bison flex doxygen op
 
 Note that the Ubuntu/Debian version needs to be recent such that G++ 4.8 is part of the standard distribution.
 
-### Software Requirements for the Bunch Cluster
-
-On a machine in the Bunch cluster you need to build newer versions of some tools to use instead of the default installation.  The following versions appear to work: Autoconf 2.69, Automake 1.15, GLPK 4.55.  You can get suitable of the other tools needed by running:
-
-```
-module add doxygen/1.8.6 gcc/4.9.1 java/jdk/1.7.0/80 glpk/4.55 autoconf/2.6.9 automake/1.15 sqlite/3.8.0.2 bison/3.0.2
-export JAVAPREFIX=/cm/shared/apps/java/jdk1.7.0_80
-mkdir /scratch/<user>/.gradle;
-export GRADLE_USER_HOME=/scratch/<user>/.gradle
-```
-
 ## Build Soufflé
 
 The Souffle project follows automake/autoconf conventions for configuring, installing and building software. To configure, build, test, and install the project, type:
