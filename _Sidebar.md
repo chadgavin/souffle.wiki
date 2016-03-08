@@ -1,6 +1,6 @@
-[How to Build Souffle](build)
+[Build Souffle](build)
 
-[How to Compile/Execute Datalog Programs](compile_execute)
+[Compile & Execute Programs](compile_execute)
 
 [User Manual](user-manual) 
 
