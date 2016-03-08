@@ -16,8 +16,6 @@ For building and installing Souffle, following software must be installed:
 
 * DoxyGen
 
-* GLPK
-
 * Java JDK
 
 ### Ubuntu/Debian Packages
@@ -25,7 +23,7 @@ For building and installing Souffle, following software must be installed:
 On a Ubuntu/Debian system, following command line would install the necessary packages:
 
 ```
-sudo apt-get install build-essential g++ automake autoconf bison flex doxygen glpk-utils openjdk-7-jdk
+sudo apt-get install build-essential g++ automake autoconf bison flex doxygen openjdk-7-jdk
 ```
 
 Note that the Ubuntu/Debian version needs to be recent such that G++ 4.8 is part of the standard distribution.
