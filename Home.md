@@ -20,24 +20,6 @@ computer hardware including multi-core computers and heterogeneous systems to ob
 * What domain specific language extensions of Datalog are necessary in Soufflé
 expressing static program analyses and its development more effectively?
 
-
-## People 
-
-* Current Contributors
-   * Bernhard Scholz
-   * Nicholas Allen
-
-
-* Past Contributors
-   * Herbert Jordan
-   * Pavle Subotic
-   * Raihan Amod
-   * Till Westmann
-
-
-
- 
-
 ## Datalog Translation
 
 We introduce a novel compilation technique that translates a Datalog program to a native
@@ -57,17 +39,7 @@ and (2) perform the relational algebra operations on disk using a relational dat
 
 ![souffle-compiler](/oracle/souffle/blob/master/doc/images/souffle-compiler.png)
 
-### [How to Build Souffle](build)
 
-### [How to Compile/Execute Datalog Programs](compile_execute)
-
-### [User Manual](user-manual) 
-
-### [Design of Souffle](Internals)
-
-### [Research & Development](Ideas)
-
-### [Open Source Governance](governance)
 
 #### Why the name Souffle?
 <sub>
