@@ -69,7 +69,7 @@ q                               - quit
 
 ### Table Relation / Rule View
 
-![rule](images/rule.png)
+[[images/rule.png]]
 
 The table views show the performance data for each Rule/Relation. Relation and Rules can 
 be referred to by their ID in commands. Relations can be referred to by their name and tab 
