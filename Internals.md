@@ -41,7 +41,7 @@ The Engine can be set up in two different modes. an interpreter and a compiler m
 ## Interpreter Mode
 The following image illustrates the engines configuration in interpreter mode.
 
-![method_architecture_inter](/oracle/souffle/blob/master/doc/images/method_architecture_inter.png)
+![method_architecture_inter](images/method_architecture_inter.png)
 
 A datalog program (DL) is loaded and processed by the parser resulting in an AST (abstract syntax tree) based representation. The parser is thereby checking for *syntactic errors* and reporting potential errors. In case the parsing fails, the processing is aborted. Furthermore, during the parser phase, preprocessor directives (macros) and component instantiations are processed. The resulting AST consists solely of a set of relation declarations and clause definitions. 
 
@@ -60,7 +60,7 @@ The engine's compiler mode is illustrated in the following image:
 
 
 
-![method_architecture_comp](/oracle/souffle/blob/master/doc/images/method_architecture_comp.png)
+![method_architecture_comp](images/method_architecture_comp.png)
 
 Its black-box external interface is identical to the interpreter mode: an input, consisting of a set of fact files and a Datalog program, is loaded, processed, and the results are written into output files. Furthermore, all the phases up until the execution phase are identical to the interpreter mode. However, instead of interpreting the RAM program within the engine's process a C++ program encoding the RAM query is generated, compiled to an executable (*EXE*), and executed. Only the executable is addressing the fact file. 
 
@@ -211,7 +211,7 @@ Souffle's RAM compiler on the other hand utilizes a mixture of direct indices co
 # Design of the Profiler
 
 ### Profiler Data Model
-![datamodel1](/oracle/souffle/blob/master/doc/images/datamodel1.png)
+![datamodel1](images/datamodel1.png)
 
 A Souffle Program consists of Non-Recursive and Recursive Relations which are
 made up of one or more Non-Recursive and Recursive Rules respectively. Recursive
@@ -222,7 +222,7 @@ Rules can be made up of different versions.
 
 
 ### Log File Format
-![logFormat](/oracle/souffle/blob/master/doc/images/logFormat.png)
+![logFormat](images/logFormat.png)
 
 The log files that SouffleProf reads must follow the format shown above.
 

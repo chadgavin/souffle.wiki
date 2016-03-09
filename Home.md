@@ -1,5 +1,5 @@
 # Soufflé 
-![souffle](/oracle/souffle/blob/master/doc/images/souffle.png)
+![souffle](images/souffle.png)
 
 The Soufflé project designs and implements novel compilation techniques for the efficient translation of Datalog programs to C++. The aim of the Souffle Datalog compiler is to use it as a domain-specific language tool for static program analysis including points-to, taint, constant-propagation, and security analyses for large-scale code bases with million lines of code. Soufflé provides the ability to rapid prototype
 and make deep design space explorations possible for the tool designers writing static
@@ -36,7 +36,7 @@ This new compilation technique overcomes performance bottlenecks observed in tra
 Datalog implementations that are (1) implemented as an interpreter
 and (2) perform the relational algebra operations on disk using a relational database.
 
-![souffle-compiler](/oracle/souffle/blob/master/doc/images/souffle-compiler.png)
+![souffle-compiler](images/souffle-compiler.png)
 
 #### Why the name Souffle?
 <sub>
