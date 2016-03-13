@@ -21,7 +21,7 @@ expressing static program analyses and its development more effectively?
 
 ## Datalog Translation
 
-We introduce a novel compilation technique that translates a Datalog program to a native
+We introduce a novel compilation technique that translates Datalog programs to a native
 C++ program. The relational algebra operations for the execution of Datalog programs
 are performed on highly optimized C++ data structures in memory, since for static program
 analysis no persistent storage or concurrency control is required, and hence the compilation
