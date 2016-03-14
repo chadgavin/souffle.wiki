@@ -6,6 +6,4 @@
 
 [Design of Soufflé](Internals)
 
-[Research & Development](Ideas)
-
 [Open Source Governance](governance)
