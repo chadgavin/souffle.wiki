@@ -1,10 +1,10 @@
-[Build Souffle](build)
+[Build Soufflé](build)
 
 [Compile & Execute Programs](compile_execute)
 
 [User Manual](user-manual) 
 
-[Design of Souffle](Internals)
+[Design of Soufflé](Internals)
 
 [Research & Development](Ideas)
 
