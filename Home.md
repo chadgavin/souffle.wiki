@@ -19,7 +19,7 @@ computer hardware including multi-core computers and heterogeneous systems to ob
 * What domain specific language extensions of Datalog are necessary in Soufflé
 expressing static program analyses and its development more effectively?
 
-There has been various systems before implementing Datalog-like languages. An incomplete list with there project sites can be found (here)[Other-Systems]. 
+There has been various systems before implementing Datalog-like languages. An incomplete list with there project sites can be found [here](Other-Systems)
 
 ## Datalog Translation
 
