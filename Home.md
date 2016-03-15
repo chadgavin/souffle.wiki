@@ -19,6 +19,8 @@ computer hardware including multi-core computers and heterogeneous systems to ob
 * What domain specific language extensions of Datalog are necessary in Soufflé
 expressing static program analyses and its development more effectively?
 
+There has been various systems before implementing Datalog-like languages. An incomplete list with there project sites can be found (here)[Other-Systems]. 
+
 ## Datalog Translation
 
 We introduce a novel compilation technique that translates Datalog programs to a native
@@ -41,5 +43,5 @@ and (2) perform the relational algebra operations on disk using a relational dat
 #### Why the name Souffle?
 <sub>
 Soufflé  is short for Systematic, Ontological, Undiscovered Fact Finding Logic Engine. The EDB represents the
-uncooked Soufflé  and the IDB causes the Soufflé  to rise, i.e., monotonically increasing knowledge. When it stops rising and a fixed-point is reached, the result is a puffed-up ready-to-eat Soufflé. Big thanks to Nicholas Allen and Diane Corney for finding a translation :+1:.
+uncooked Soufflé  and the IDB causes the Soufflé  to rise, i.e., monotonically increasing knowledge. When it stops rising and a fixed-point is reached, the result is a puffed-up ready-to-eat Soufflé. Big thanks to Nicholas Allen and Diane Corney from Oracle Labs for finding a translation :+1:.
 </sub>
