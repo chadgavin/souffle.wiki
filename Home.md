@@ -10,20 +10,17 @@ the execution of static program analyses written in Datalog scalable for large c
 Hence, new high-performance execution models are required that go beyond state of-the art
 techniques. Soufflé differs from existing Datalog implementations. Soufflé aims to be a
 computational machinery for static program analyses solely without the database
-management aspects. For this reason, new compilation techniques are investigated such as improved semi-naive evaluation, staged-compilation with a new abstract machine, partial evaluation, and parallelization for achieving high performance.
+management aspects. For this reason, new compilation techniques are investigated such as improved semi-naive evaluation, staged-compilation with a new abstract machine, partial evaluation, and parallelisation for achieving high performance.
 
-This research effort differs from existing Datalog research: In this research project, the Soufflé datalog compiler aims to be a computational machinery rather than a front-end language for a relational database. The major research questions in the Soufflé project are centered around:
+The major research questions in the Soufflé project are centered around:
 * How to translate declarative rules to imperative programs efficiently on modern
-computer hardware including multi-core computers and heterogeneous systems to obtain peak performance
-(SIMDs, GPGPUs, clusters, etc.)?
+computer hardware including multi-core computers?
 * What domain specific language extensions of Datalog are necessary in Soufflé
 expressing static program analyses and its development more effectively?
 
-There has been various systems before implementing Datalog-like languages. An incomplete list with there project sites can be found [here](Other-Systems).
-
 ## Datalog Translation
 
-We introduce a novel compilation technique that translates Datalog programs to a native
+We introduce a novel compilation technique that translates a Datalog program to a native
 C++ program. The relational algebra operations for the execution of Datalog programs
 are performed on highly optimized C++ data structures in memory, since for static program
 analysis no persistent storage or concurrency control is required, and hence the compilation
@@ -40,8 +37,23 @@ and (2) perform the relational algebra operations on disk using a relational dat
 
 [[images/souffle-compiler.png]]
 
-#### Why the name Souffle?
+## Publications
+ * `Bernhard Scholz, Herbert Jordan, Pavle Subotic, Till Westmann: On fast large-scale program analysis in Datalog. CC 2016: 196-206`
+ * `Bernhard Scholz, Kostyantyn Vorobyov, Padmanabhan Krishnan, Till Westmann: A Datalog Source-to-Source Translator for Static Program Analysis: An Experience Report. ASWEC 2015: 28-37`
+
+## Contributors
+
+ * **Bernhard Scholz**: project lead, design and implementation
+ * **Herbert Jordan**: high-performance parallel data-structures, language extensions including records and components, static type system, major refactoring of the system
+ * **Paul Subotic**: index selection for relations
+ * **Raihaan Amod**: profiler
+ * **Alex Jordan**: support designing/implementing the object-oriented C++ interface for Soufflé
+ * **Nicholas Allen**: refactoring of the front-end
+
+Soufflé's history can be found [here](Contributors).
+
+#### Why the name Soufflé?
 <sub>
 Soufflé  is short for Systematic, Ontological, Undiscovered Fact Finding Logic Engine. The EDB represents the
-uncooked Soufflé  and the IDB causes the Soufflé  to rise, i.e., monotonically increasing knowledge. When it stops rising and a fixed-point is reached, the result is a puffed-up ready-to-eat Soufflé. Big thanks to Nicholas Allen and Diane Corney from Oracle Labs for finding a translation :+1:.
+uncooked Soufflé  and the IDB causes the Soufflé  to rise, i.e., monotonically increasing knowledge. When it stops rising and a fixed-point is reached, the result is a puffed-up ready-to-eat Soufflé. Big thanks to Nicholas Allen and Diane Corney for finding a translation :+1:.
 </sub>

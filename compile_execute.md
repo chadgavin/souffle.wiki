@@ -61,31 +61,3 @@ At the moment the query planner is still very experimental and does not produce 
 
 ## Profiling 
 As a side-effect of execution, a profile log can be generated. The profile log can be visualized using the souffle-profiler. The option for enabling the profile log is option ```-p <log-file>``` that works for the interpreter as well as the compiler. The profiler is described in the [profiler](profiler) section. 
-
-## Output to Sqlite Database
-The relations computed by the Datalog program can be output to an sqlite database for offline querying.
-
-After using Souffle to generate an executable (with the ```-o``` option), executing the generated program with the ```--output-db <db-file>``` option will cause the relations to be stored in the specified file.
-
-If the program was compiled with the ```--debug``` option, then the contents of all relations will be stored in the database, otherwise, only output relations will be included.
-
-The database schema consists of:
- - a symbol table, ```__SymbolTable``` (mapping symbol ids to their corresponding string)
- - a ```_<relation-name>``` table for each relation (in which symbols are referred to by their ids)
- - a ```<relation-name>``` view for each relation (in which symbols are resolved to their corresponding string)
-
-Note that record types are not fully supported (they are only stored as their id, and their fields are not accessible).
-
-## Miscellaneous 
-
-Souffle provides various means to debug and visualize/read the input program as a strongly connected component graph, RAM program, formated program, and or optimized program. The options for enabling these features are listed below:
-```
-    --dl-file=<FILE>               Write datalog program to a file in pretty print format
-    --opt-dl-file=<FILE>           Write optimized datalog program to a file in pretty print format
-    --ram-file=<FILE>              Write RAM program as text file
-    --scc-graph=<FILE>             Write SCC graph as graphviz-file
-    --prec-graph=<FILE>            Write precedence graph as graphviz-file
-    --schedule-report=<FILE>       Write scheduling report to file, - for std-out
-
-    -v, --verbose                  Verbose output
-```

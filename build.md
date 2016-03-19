@@ -4,11 +4,13 @@
 
 For building and installing Souffle, following software must be installed:
 
-* Make, Autoconf tools, GNU G++ supporting C++11 (from version 4.8), Bison, Flex, DoxyGen, Java JDK
+* Make, Autoconf tools, GNU G++ supporting C++11 and OpenMP (from version 4.8), Bison (from version 3.0.2), Flex, DoxyGen, Java JDK
 
-### Ubuntu/Debian Packages
+CLANG++ with OpenMP support can be used as an alternative for G++.
 
-On a Ubuntu/Debian system, following command line would install the necessary packages:
+### Ubuntu/Debian Build
+
+On a Ubuntu/Debian system, following command installs the necessary developer tools to compile and build Soufflé:
 
 ```
 sudo apt-get install build-essential g++ automake autoconf bison flex doxygen openjdk-7-jdk
@@ -16,26 +18,56 @@ sudo apt-get install build-essential g++ automake autoconf bison flex doxygen op
 
 Note that the Ubuntu/Debian version needs to be recent such that G++ 4.8 is part of the standard distribution.
 
-## Build Soufflé
-
-The Souffle project follows automake/autoconf conventions for configuring, installing and building software. To configure, build, test, and install the project, type:
+The Soufflé project follows automake/autoconf conventions for configuring, installing and building software. To configure, build, test, and install the project, type:
 ```
  cd souffle
  sh ./bootstrap
- ./configure --prefix=<souffle-dir>
+ ./configure
  make
- make check 
+```
+
+
+### MAC OS X Build
+
+On a MAC OS X system, following command installs the necessary packages:
+```
+brew update
+brew reinstall gcc --without-multilib
+brew install bison
+```
+and Soufflé is built by 
+
+```
+cd souffle
+export CXX=/usr/local/bin/g++-5
+export CXXFLAGS=-fopenmp
+export SOUFFLECPP=/usr/local/bin/cpp-5
+sh ./bootstrap
+./configure
+make
+```
+
+### Testing Soufflé
+
+With 
+```
+ make check
+```
+numerous unit tests and regression tests are performed. This may take up to 45min. 
+
+### Installing Soufflé 
+
+If you would like to install Soufflé in your system, specify an installation directory with `./configure --prefix=<install-dir>`. The executable, scripts, and header files will be stored in the directory ```<install-dir>```. Use an absolute path for ```<install-dir>```. Type 
+```
  make install
 ```
-which stores executable, scripts, and header files in the directory of your choice denoted by ```<souffle-dir>```.  Use an absolute path for ```<souffle-dir>```.
-
-By setting the path variable 
+to install Soufflé. By setting the path variable 
 ```
- PATH=$PATH:<souffle-dir>/bin
+ PATH=$PATH:<install-dir>/bin
 ``` 
-The commands ```souffle``` and ```souffle-profile``` are ready to use. 
+the Soufflé commands ```souffle``` and ```souffle-profile``` are available to the users.
 
-# Running a simple example 
+# Running a Simple Example 
 
 Create the following Datalog program and save it to `reachable.dl`.
 
