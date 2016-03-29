@@ -1,6 +1,6 @@
 # Other Systems
 
-There is a cornucopia of Datalog systems: 
+There is a cornucopia of Datalog systems for a wide range of applications. They also have different design goals:
  
  * [bddbddb](http://bddbddb.sourceforge.net): based on BDDs, single core execution. 
  * [SociaLite](http://socialite-lang.github.io): based on map/reduce, distributed computing
