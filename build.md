@@ -32,8 +32,9 @@ The Soufflé project follows automake/autoconf conventions for configuring, inst
 On a MAC OS X system, following command installs the necessary packages:
 ```
 brew update
+brew install autoconf automake bison
 brew reinstall gcc --without-multilib
-brew install bison
+brew link bison --force
 ```
 and Soufflé is built by 
 
