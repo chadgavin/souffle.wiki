@@ -29,14 +29,17 @@ The Soufflé project follows automake/autoconf conventions for configuring, inst
 
 ### MAC OS X Build
 
-On a MAC OS X system, following command installs the necessary packages:
+MAC OS X does not have OpenMP/C++ nor a bison version 3.0.2 or higher installed. We recommend [brew](http://brew.sh) to install the required tools to build Soufflé. Run the following commands prior to executing `./configure`:
 ```
 brew update
 brew install autoconf automake bison
 brew reinstall gcc --without-multilib
 brew link bison --force
 ```
-and Soufflé is built by 
+
+In addition, [Java JDK](https://java.com/en/download/) is necessary to build the profiler of Soufflé. 
+
+Soufflé is built by 
 
 ```
 cd souffle
