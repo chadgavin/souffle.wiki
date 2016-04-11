@@ -13,7 +13,7 @@ CLANG++ with OpenMP support can be used as an alternative for G++.
 On a Ubuntu/Debian system, following command installs the necessary developer tools to compile and build Soufflé:
 
 ```
-sudo apt-get install build-essential g++ automake autoconf bison flex doxygen openjdk-7-jdk
+sudo apt-get install git build-essential g++ automake autoconf bison flex doxygen openjdk-7-jdk
 ```
 
 Note that the Ubuntu/Debian version needs to be recent such that G++ 4.8 is part of the standard distribution.
