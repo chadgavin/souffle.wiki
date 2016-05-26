@@ -34,6 +34,28 @@ There are two types of tests:
  * Positive tests: store your fact files in the facts sub-directory and the expected output files (as .csv) in the directory of the testcase
  * Negative tests: store your error file in the directory of the testcase
 
+
+Within each .at file is a sequence of test cases in the following format:
+
+```
+POSITIVE_TEST([name], [category])
+```
+
+The test case should then be placed in `category/name/` relative to the tests directory. This directory should contain:
+* `name.dl` : the datalog program to be tested
+* `name.out` : expected stdout output
+* `name.err` : expected stderr output
+* `output_rel.csv`  : the expected contents of any IDB relation of the name `output_rel` defined in `name.dl`.
+* `facts/input_rel.facts` : the contents of any EDB relation of the name `input_rel` defined in `name.dl`.
+
+
+A test may also be defined as a multi-test:
+
+```POSITIVE_MULTI_TEST([name],[category], [[case_1], ... , [case_n]])```
+
+In this instance, `name.dl` is still located in `category/name/`, while the files listed above should be in `category/name/case_i/`, for the appropriate case, but `.facts` files should not be inside a `facts/` directory.
+
+
 # Architecture
 
 The Engine can be set up in two different modes. an interpreter and a compiler mode. The corresponding modes are covered in the following subsections.
