@@ -57,7 +57,12 @@ With
 ```
  make check
 ```
-numerous unit tests and regression tests are performed. This may take up to 45min. 
+numerous unit tests and regression tests are performed. This may take up to 45min.
+However, this may be sped up with, for instance:
+```
+TESTSUITEFLAGS=-j8 make check
+```
+which will run 8 jobs at a time.
 
 ### Installing Soufflé 
 
