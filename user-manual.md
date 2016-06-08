@@ -140,6 +140,10 @@ where the relation "Scope" defines the set of values that "y" can take.
 # Comments and Pre-Processing
 Souffle utilizes the same comment syntax as C/C++. Furthermore, all souffle programs are passed through the C pre-processor. As a consequence, e.g. `#include` pragmas may be utilized to organize Datalog input queries into several files and reuse common constructs within several programs. Also, constants may be defined utilizing the `#define` pragma.
 
+# Identifier Naming Rules
+Souffle Identifiers follow the C++ naming conversion: 
+- The identifier can only be composed of letters (lower or upper case), numbers, and the underscore character. That means the name can not contain symbols (except the underscore) nor whitespace.
+- The identifier must begin with a letter (lower or upper case) or an underscore. It can not start with a number.
 
 # Advanced Topics
 In addition to the topics covered on this page souffle offers a series of advanced features. Those are covered on their respective pages:
