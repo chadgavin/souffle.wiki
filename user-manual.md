@@ -142,8 +142,8 @@ Souffle utilizes the same comment syntax as C/C++. Furthermore, all souffle prog
 
 # Identifier Naming Rules
 Souffle Identifiers follow the C++ naming convention, except that a question mark may appear anywhere.
-- The identifier can only be composed of letters (lower or upper case), numbers, the question mark, and the underscore character. That means the name can not contain whitespace, or any symbols other than underscores and question marks.
-- The identifier must begin with a letter (lower or upper case), an underscore or a question mark. It can not start with a number.
+- The identifier can only be composed of letters (lower or upper case), numbers, or the question mark and underscore characters. That means the name can not contain whitespace, or any symbols other than underscores or question marks.
+- The identifier must begin with a letter (lower or upper case), an underscore, or a question mark. It can not start with a number.
 
 # Advanced Topics
 In addition to the topics covered on this page souffle offers a series of advanced features. Those are covered on their respective pages:
