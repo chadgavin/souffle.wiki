@@ -38,6 +38,7 @@ and (2) perform the relational algebra operations on disk using a relational dat
 [[images/souffle-compiler.png]]
 
 ## Publications
+ *  `Herbert Jordan, Bernhard Scholz, Pavle Subotic: Souffle: On Synthesis of Datalog for Program Analyzers. CAV 2016
  * `Bernhard Scholz, Herbert Jordan, Pavle Subotic, Till Westmann: On fast large-scale program analysis in Datalog. CC 2016: 196-206`
  * `Bernhard Scholz, Kostyantyn Vorobyov, Padmanabhan Krishnan, Till Westmann: A Datalog Source-to-Source Translator for Static Program Analysis: An Experience Report. ASWEC 2015: 28-37`
 
@@ -45,7 +46,7 @@ and (2) perform the relational algebra operations on disk using a relational dat
 
  * **Bernhard Scholz**: project lead, design and implementation
  * **Herbert Jordan**: high-performance parallel data-structures, language extensions including records and components, static type system, major refactoring of the system
- * **Paul Subotic**: index selection for relations
+ * **Paul Subotic**: index selection for relations, language extensions (incl. nullary relations, bit-vectors), analysis of networks
  * **Raihaan Amod**: profiler
  * **Alex Jordan**: support designing/implementing the object-oriented C++ interface for Soufflé
  * **Nicholas Allen**: refactoring of the front-end
