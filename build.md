@@ -4,7 +4,7 @@
 
 For building and installing Souffle, following software must be installed:
 
-* Make, Autoconf tools, GNU G++ supporting C++11 and OpenMP (from version 4.8), Bison (from version 3.0.2), Flex, DoxyGen, Java JDK
+* Make, Autoconf tools, GNU G++ supporting C++11 and OpenMP (from version 4.8), Bison (from version 3.0.2), Flex, DoxyGen, Java JDK, boostlib >=1.54
 
 CLANG++ with OpenMP support can be used as an alternative for G++.
 
