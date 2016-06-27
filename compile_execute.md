@@ -1,6 +1,6 @@
 # Compiling & Executing Datalog Programs
 
-Soufflé provides an interpreter, a compiler, and a feedback-directed compilation infrastructure for compiling and executing Datalog programs. Profile information can be generated and visualized with a [profiling tool](profiler). The various modi how to run Soufflé is determined by the argument parameters of the souffle command. 
+Soufflé provides an interpreter, a compiler, and a feedback-directed compilation infrastructure for compiling and executing Datalog programs. Profile information can be generated and visualized with a [profiling tool](profiler). The Soufflé execution mode (compile, interpret etc.) is determined by the argument parameters of the souffle command. 
 
 ## Input / Output
 The Soufflé permits that facts can be sourced from tab-separated input files to separate the Datalog programs from their data. In Datalog literature the tab-separated input files can be seen as the extensional database (EDB) of the program. The input of a Datalog program are stored in form of fact files that are tab-separated files. The location of the input files are specified by the parameter ```-F <fact-dir>```, the files for the input relations are expected in director ```<fact-dir>```. If flag is not specified, it is assumed that the fact files are stored in the current directory. The filenames of the input files must coincide with the names of the input relations in the program. For example, the declaration 
