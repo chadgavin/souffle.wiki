@@ -87,7 +87,7 @@ Create the following Datalog program and save it to `reachable.dl`.
 //
 // Edge
 //
-.decl Edge        (n:Node, n:Node)
+.decl Edge        (n:Node, m:Node)
 
 Edge("0","1").
 Edge("1","2").
@@ -98,7 +98,7 @@ Edge("1","4").
 // Reachable 
 //
 
-.decl Reachable   (n:Node, n:Node) output
+.decl Reachable   (n:Node, m:Node) output
 
 Reachable(x,y)  :- Edge(x,y).
 Reachable(x,y)  :- Edge(x,z), Reachable(z,y).
