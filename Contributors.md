@@ -15,4 +15,5 @@ The current contributors with their code contributions are listed below:
  * **Nicholas Allen**: refactoring of the front-end
 
 ## Publications
+ * `Herbert Jordan, Bernhard Scholz, Pavle Subotic: Souffle: On Synthesis of Program Analyzers. CAV 2016
  * `Bernhard Scholz, Herbert Jordan, Pavle Subotic, Till Westmann: On fast large-scale program analysis in Datalog. CC 2016: 196-206`
