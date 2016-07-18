@@ -43,8 +43,8 @@ and (2) perform the relational algebra operations on disk using a relational dat
  * `Bernhard Scholz, Kostyantyn Vorobyov, Padmanabhan Krishnan, Till Westmann: A Datalog Source-to-Source Translator for Static Program Analysis: An Experience Report. ASWEC 2015: 28-37`
 
 ## Talks
- * `Bernhard Scholz: An Experience Report: Efficient Analysis using Souffle, 8/7/16, Oracle Labs in Brisbane, Australia.
-https://www.youtube.com/watch?v=8WM0im4RV7M`
+ * `Bernhard Scholz: An Experience Report: Efficient Analysis using Souffle, 8/7/16, Oracle Labs in Brisbane, Australia.`
+https://www.youtube.com/watch?v=8WM0im4RV7M
 
 ## Contributors
 
