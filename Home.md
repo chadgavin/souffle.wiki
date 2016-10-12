@@ -54,7 +54,7 @@ https://www.youtube.com/watch?v=8WM0im4RV7M
  * **Bernhard Scholz**: project lead, design and implementation
  * **Herbert Jordan**: high-performance parallel data-structures, language extensions including records and components, static type system, major refactoring of the system
  * **Paul Subotic**: General maintenance/refactoring, index selection for relations, language extensions, Java interface, analysis of cloud/networks
- * ** Kostyantyn Vorobyov : Build system improvements
+ * **Kostyantyn Vorobyov**: Build system improvements
  * **Raihaan Amod**: profiler
  * **Alex Jordan**: support designing/implementing the object-oriented C++ interface for Soufflé
  * **Nicholas Allen**: refactoring of the front-end
