@@ -36,6 +36,7 @@ brew install autoconf automake bison boost libtool
 brew reinstall gcc --without-multilib
 brew link bison --force
 ```
+Note: Be careful with the search path for bison, so it points to the correct one. By default, macOS includes bison 2.3 at /usr/bin/bison, however brew installs the newer version to /usr/local/bin/bison.
 
 In addition, [Java JDK](https://java.com/en/download/) is necessary to build the profiler of Soufflé. 
 
