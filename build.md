@@ -4,7 +4,7 @@
 
 For building and installing Souffle, following software must be installed:
 
-* Make, Autoconf tools, GNU G++ supporting C++11 and OpenMP (from version 4.8), Bison (from version 3.0.2), Flex, DoxyGen, Java JDK, boostlib >=1.54
+* Make, Autoconf tools, GNU G++ supporting C++11 and OpenMP (from version 4.8), Bison (from version 3.0.2), Flex, DoxyGen, Java JDK
 
 CLANG++ with OpenMP support can be used as an alternative for G++.
 
@@ -32,7 +32,7 @@ The Soufflé project follows automake/autoconf conventions for configuring, inst
 MAC OS X does not have OpenMP/C++ nor a bison version 3.0.2 or higher installed. We recommend [brew](http://brew.sh) to install the required tools to build Soufflé. Run the following commands prior to executing `./configure`:
 ```
 brew update
-brew install autoconf automake bison boost libtool
+brew install autoconf automake bison libtool
 brew reinstall gcc --without-multilib
 brew link bison --force
 ```
