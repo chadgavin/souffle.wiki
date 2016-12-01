@@ -2,7 +2,7 @@
 
 ## Software Requirements
 
-For building and installing Souffle, following software must be installed:
+To build and install Souffle, the following software must be installed:
 
 * Make, Autoconf tools, GNU G++ supporting C++11 and OpenMP (from version 4.8), Bison (from version 3.0.2), Flex, DoxyGen, Java JDK
 
@@ -13,7 +13,7 @@ CLANG++ with OpenMP support can be used as an alternative for G++.
 On a Ubuntu/Debian system, following command installs the necessary developer tools to compile and build Soufflé:
 
 ```
-sudo apt-get install sudo apt-get install autoconf automake bison build-essential clang doxygen flex g++ git make openjdk-7-jdk python
+sudo apt-get install autoconf automake bison build-essential clang doxygen flex g++ git make openjdk-8-jdk python
 ```
 
 Note that the Ubuntu/Debian version needs to be recent such that G++ 4.8 is part of the standard distribution.
