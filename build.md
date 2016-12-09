@@ -2,7 +2,7 @@
 
 ## Pre-Build Packages
 
-Soufflé has pre-built packages. You find the pre-built packages [here](/releases/latest).
+Soufflé has pre-built packages. You find the pre-built packages [here](http://github.com/souffle-lang/souffle/releases/latest).
 
 ## Software Requirements
 
