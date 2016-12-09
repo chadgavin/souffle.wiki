@@ -1,5 +1,9 @@
 # Building and Installation of Soufflé
 
+## Pre-Build Packages
+
+Soufflé has pre-built packages. You find the pre-built packages (here)[/releases/latest].
+
 ## Software Requirements
 
 To build and install Souffle, the following software must be installed:
