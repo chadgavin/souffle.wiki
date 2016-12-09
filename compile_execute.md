@@ -26,8 +26,7 @@ The interpreter is the default option when invoking the ```souffle``` as a comma
 
 ## Compiler 
 
-The compiler of souffle is enabled using the flag ```-c``` or the flag ```-o <exec>``` 
-(or its long version ```--dl-program=<exec>```). The compiler translates a Datalog program to a C++ program that is compiled to an executable and executed. The performance of a compiled Datalog is superior to the interpreter, however, the compilation of the C++ program may take some time. 
+The compiler of souffle is enabled using the flag ```-c```, the flag ```-o <exec>```, or the flag ```-g <class>.cpp``` (or its long version ```--dl-program=<exec>```). The compiler translates a Datalog program to a C++ program that is compiled to an executable and executed. The performance of a compiled Datalog is superior to the interpreter, however, the compilation of the C++ program may take some time. 
 
 The difference between the flag ```-c``` and ```-o``` (or its long version ```--dl-program```) is whether the program is compiled and immediately executed with the former option or whether an executable is generated with the latter option. If compiled with option ```-o <exec```, the executable is a standalone program whose options can be queried with flag ```-h```. The following message would be produced,
 
