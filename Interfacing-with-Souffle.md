@@ -77,3 +77,5 @@ The current tuple provides stream operators to write data into variables.
             }
       } 
 ```
+
+# JNI Interface
