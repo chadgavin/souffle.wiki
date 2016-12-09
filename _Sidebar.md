@@ -1,6 +1,6 @@
-[Build Souffle](build)
+[Build Soufflé](build)
 
-[Compile & Execute Programs](compile_execute)
+[Run Soufflé](compile_execute)
 
 [User Manual](user-manual) 
 
