@@ -78,6 +78,8 @@ The current tuple provides stream operators to write data into variables.
       } 
 ```
 
+Alternatively, the method ```prog->printAll()``` writes the contents of the output relations into files. 
+
 ## JNI Interface
 
 TBD.
