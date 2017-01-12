@@ -46,7 +46,7 @@ the operation is contracted to
 ```
 for( e1 : A ) {
     if ( e1 in B ) {
-        C.insert( e1[0], e2[1] );
+        C.insert( e1[0], e1[1] );
     }
 } 
 ```
