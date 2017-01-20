@@ -73,7 +73,7 @@ q                               - quit
 
 The table views show the performance data for each Rule/Relation. Relation and Rules can 
 be referred to by their ID in commands. Relations can be referred to by their name and tab 
-completion is available. Column TOT_R refers to the total runtime of a relation/rule, column 
+completion is available. Column TOT_T refers to the total runtime of a relation/rule, column 
 NREC_T refers to the non-recursive portion of the runtime, column REC_T refers to the recursive 
 portion of the runtime, column MERGE_T refers to the copy overheads related to the 
 semi-naive evaluation updating the delta knowledge for the next iteration. The column
