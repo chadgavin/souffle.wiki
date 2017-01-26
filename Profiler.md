@@ -48,7 +48,7 @@ The following commands are available:
 
 ```
 rel                             - display relation table.
-rel <relation id/name           - display all rules of given relation.
+rel <relation id/name>          - display all rules of given relation.
 rul                             - display rule table
 rul <rule id>                   - display all version of given rule.
 rul id                          - display all rules names and ids.
