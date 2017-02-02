@@ -11,7 +11,7 @@ The semantic of types is defined by their associated domains. Let T be a type an
 * D(U) ⊂ D(number) if U is defined by `.number_type U`
 * D(S) ⊂ D(symbol) if S is defined by `.symbol_type S`
 * D( T1 | T2 | ... | Tn ) ⊇ D(T1) ∪ D(T2) ∪ ... ∪ D(Tn)
-* D( [ f1 : T1 , f2 : T2 , ... , fn : Tn ) ⊇ D(T1) x D(T2) x ... x D(Tn)
+* D( [ f1 : T1 , f2 : T2 , ... , fn : Tn ] ) ⊇ D(T1) x D(T2) x ... x D(Tn)
 
 Furthermore, for two primitive types U and S we have that
 
