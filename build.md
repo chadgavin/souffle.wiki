@@ -18,7 +18,8 @@ On a Ubuntu/Debian system, following command installs the necessary developer to
 
 ```
 sudo apt-get install autoconf automake bison build-essential clang doxygen flex g++ git make libedit-dev
-libsqlite3-dev openjdk-8-jdk pkg-config python```
+libsqlite3-dev openjdk-8-jdk pkg-config python
+```
 
 Note that the Ubuntu/Debian version needs to be recent such that G++ 4.8 is part of the standard distribution.
 
