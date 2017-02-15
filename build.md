@@ -17,7 +17,7 @@ CLANG++ with OpenMP support can be used as an alternative for G++.
 On a Ubuntu/Debian system, following command installs the necessary developer tools to compile and build Soufflé:
 
 ```
-sudo apt-get install autoconf automake bison build-essential clang doxygen flex g++ git make libedit-dev
+sudo apt-get install autoconf automake bison build-essential clang doxygen flex g++ git make
 libsqlite3-dev openjdk-8-jdk pkg-config python
 ```
 
@@ -37,7 +37,7 @@ The Soufflé project follows automake/autoconf conventions for configuring, inst
 MAC OS X does not have OpenMP/C++ nor a bison version 3.0.2 or higher installed. We recommend [brew](http://brew.sh) to install the required tools to build Soufflé. Run the following commands prior to executing `./configure`:
 ```
 brew update
-brew install autoconf automake bison libtool libedit pkg-config
+brew install autoconf automake bison libtool pkg-config
 brew reinstall gcc --without-multilib
 brew link bison --force
 ```
