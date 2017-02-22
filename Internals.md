@@ -235,12 +235,7 @@ Souffle's RAM compiler on the other hand utilizes a mixture of direct indices co
 ### Profiler Data Model
 [[images/datamodel1.png]]
 
-A Souffle Program consists of Non-Recursive and Recursive Relations which are
-made up of one or more Non-Recursive and Recursive Rules respectively. Recursive
-Rules and Recursive Relations execute in one or more Iterations. The performance
-characteristics of a Relation or Rule consists of the following: runtime, recursive
-runtime, non-recursive runtime, merge time and number of tuples produced. Recursive 
-Rules can be made up of different versions.
+A Souffle Program consists of Non-Recursive and Recursive Relations which are made up of one or more Non-Recursive and Recursive Rules respectively. Recursive Rules and Recursive Relations execute in one or more Iterations. The performance characteristics of a Relation or Rule consists of the following: runtime, recursive runtime, non-recursive runtime, merge time and number of tuples produced. Recursive Rules can be made up of different versions.
 
 
 ### Log File Format
@@ -250,18 +245,18 @@ The log files that SouffleProf reads must follow the format shown above.
 
 ### Classes
 
-* **Cli** - controls the lauching of SouffleProf                 
-* **DataComparator** - comparator for sorting tables
-* **Gui3** - setup of graphical components
-* **GuiControl3** - controls the graphical user interface
-* **Iteration** - data class for Iterations
-* **ProgramRun** - data class of Program run
-* **ProgressCellRenderer** - controls table visualisations
-* **Reader** - parses a log file and inserts data into data model
-* **Relation** - data class for Relations
-* **Rule** -  data class for Rules
-* **RuleRecursive** -  data class for Recursive Rules
-* **SouffleProf** - main class    
-* **TableRenderer** - controls table highlighting
-* **Tui** - controls the textual user interface
-* **WaitLayerUI** - controls the loading circle indicator
+* **Cell** - An object holder to be inserted into a Table Row
+* **Cli** - Controls the launching of SouffleProf                 
+* **DataComparator** - Comparator functions for sorting tables
+* **html_string** - Holds the HTML/JS string for the GUI
+* **Iteration** - Data class for Iterations
+* **OutputProcessor** - Controls data to table conversion
+* **ProgramRun** - Data class of the Program Run
+* **Reader** - Parses log file and generates data model (both offline/live)
+* **Relation** - Data class for Relations
+* **Row** - Holder for a vector of Cell objects of different types
+* **Rule** - Data class for Rules
+* **StringUtils** - A series of functions for string manipulation/file system
+* **Table** - Holds a vector of Rows and sorts them    
+* **Tui** - Controls the Text User Interface
+* **UserInputReader** - Controls user input for tab completion/history
