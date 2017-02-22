@@ -20,6 +20,10 @@ On a Ubuntu/Debian system, following command installs the necessary developer to
 sudo apt-get install autoconf automake bison build-essential clang doxygen flex g++ git make
 libsqlite3-dev openjdk-8-jdk pkg-config python
 ```
+If clang++ is used to build Soufflé, then the libomp-dev package may also be required if support of parallel execution is needed.
+```
+sudo apt-get install libomp-dev
+```
 
 Note that the Ubuntu/Debian version needs to be recent such that G++ 4.8 is part of the standard distribution.
 
