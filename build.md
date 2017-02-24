@@ -17,8 +17,8 @@ CLANG++ with OpenMP support can be used as an alternative for G++.
 On a Ubuntu/Debian system, following command installs the necessary developer tools to compile and build Soufflé:
 
 ```
-sudo apt-get install autoconf automake bison build-essential clang doxygen flex g++ git make
-libsqlite3-dev openjdk-8-jdk pkg-config python
+sudo apt-get install autoconf automake bison build-essential doxygen flex g++ git make
+libsqlite3-dev libz-dev openjdk-8-jdk pkg-config python
 ```
 If clang++ is used to build Soufflé, then the libomp-dev package may also be required if support of parallel execution is needed.
 ```
@@ -111,7 +111,8 @@ Edge("1","4").
 // Reachable 
 //
 
-.decl Reachable   (n:Node, m:Node) output
+.decl Reachable   (n:Node, m:Node)
+.output Reachable
 
 Reachable(x,y)  :- Edge(x,y).
 Reachable(x,y)  :- Edge(x,z), Reachable(z,y).
