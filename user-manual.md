@@ -54,7 +54,7 @@ type system are covered below.
 
 # Types
 
-Souffle utilizes a typed Datalog dialect to conduct static checks enabling the early detection of errors in Datalog query specifications. Each attribute of involved relations has to be typed. Based on those, Souffle attempts to deduce a type for all terms within all the Horn clauses within a given Datalog program. In case no type can be deduced for some terms, a typing error is reported -- indicating a likely inconsistency in the query specification.
+Souffle utilises a typed Datalog dialect to conduct static checks enabling the early detection of errors in Datalog query specifications. Each attribute of involved relations has to be typed. Based on those, Souffle attempts to deduce a type for all terms within all the Horn clauses within a given Datalog program. In case no type can be deduced for some terms, a typing error is reported -- indicating a likely inconsistency in the query specification.
 
 ## Type Definitions 
 
@@ -62,9 +62,9 @@ There are two basic types in Souffle: (1) `symbol` and (2) `number`. Those types
 
 * **Numbers** are signed integer numbers and are fixed to a fixed range. At the moment the range is fixed to the `int32_t` type covering the range [ -2^31 .. 2^31 -1 ]. However, the type could be altered by a compile time flags to any basic type that the C++ compiler supports. 
 
-* **Symbols** are reference values that have a symbolic representation as well. They are currently represented as strings. Thus, string based operations, e.g. string concatenation, may introduce new values not being present in any input set to the stable result set.
+* **Symbols** are reference values that have a symbolic representation as well. They are currently represented as strings. Thus, string based operations, e.g. string concatenation, may introduce new values not present in any input set to the stable result set.
 
-Currently, no distinction between symbols representing entities and their string representation is made. As a consequence, any symbol may be interpreted as a string for string operations. This would, for instance, enable the creation of a new city "BrisbaneSydney" through an expression `cat(X,Y)` where the variables `X` and `Y` are bound correspondingly. It is the users responsibility to use `cat` only in sound contexts. Future development steps may resolve this shortcoming in the type system.
+Currently, no distinction is made between symbols representing entities and their string representation. As a consequence, any symbol may be interpreted as a string for string operations. This would, for instance, enable the creation of a new city "BrisbaneSydney" through an expression `cat(X,Y)` where the variables `X` and `Y` are bound correspondingly. It is the user's responsibility to use `cat` only in sound contexts. Future development steps may resolve this shortcoming in the type system.
 
 Based on those predefined types, user defined types may be specified. There are three ways of defining new types:
 
@@ -108,7 +108,7 @@ A(x,y) :- B(x,y).
 a pair (x,y) is in A, if it is in B. 
 
 Clauses have qualifiers which direct the query planner for better query execution. The qualifier  
-".strict" forces the query planner to use the order of the specified clause. The qualifer ".plan" 
+".strict" forces the query planner to use the order of the specified clause. The qualifier ".plan" 
 permits the programmer to specify for each version of the clause an own schedule. Several versions 
 of a clause may occur if the clause is evaluated in a fixpoint. 
 
@@ -138,7 +138,7 @@ A(x,y) :- R(x), Scope(y), !S(y).
 where the relation "Scope" defines the set of values that "y" can take.
 
 # Comments and Pre-Processing
-Souffle utilizes the same comment syntax as C/C++. Furthermore, all souffle programs are passed through the C pre-processor. As a consequence, e.g. `#include` pragmas may be utilized to organize Datalog input queries into several files and reuse common constructs within several programs. Also, constants may be defined utilizing the `#define` pragma.
+Souffle utilises the same comment syntax as C/C++. Furthermore, all souffle programs are passed through the C pre-processor. As a consequence, e.g. `#include` pragmas may be utilised to organise Datalog input queries into several files and reuse common constructs within several programs. Also, constants may be defined utilising the `#define` pragma.
 
 # Identifier Naming Rules
 Souffle Identifiers follow the C++ naming convention, except that a question mark may appear anywhere.
