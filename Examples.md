@@ -45,7 +45,8 @@ alias(X,X) :- assign(_,X).
 alias(X,Y) :- assign(X,Y).
 alias(X,Y) :- ld(X,A,F), alias(A,B), st(B,F,Y).
 
-.decl pointsTo( a:var, o:obj ) output
+.decl pointsTo( a:var, o:obj )
+.output pointsTo
 pointsTo(X,Y) :- new(X,Y).
 pointsTo(X,Y) :- alias(X,Z), pointsTo(Z,Y).
 ``` 
@@ -55,11 +56,11 @@ The analysis itself is broken up in two parts:
 * computation of aliases
 * computation of the var-points-to relation based on aliases
 
-Note that in particular for the last rule of the `alias` relation the utilization of typed attributes ensures that connections between attributes are consistently established. Problems caused by e.g. getting the wrong order of parameters can be effectively prevented.
+Note that in particular for the last rule of the `alias` relation the utilisation of typed attributes ensures that connections between attributes are consistently established. Problems caused by e.g. getting the wrong order of parameters can be effectively prevented.
 
 
 ## DefUse Chains with Composed Types
-The following example utilizes a composed type to model a type hierarchy for instructions.
+The following example utilises a composed type to model a type hierarchy for instructions.
 ```
 .type Var
 .type Read
@@ -91,12 +92,13 @@ succ("r3","w2").
 flow(X,Y) :- succ(X,Y).
 flow(X,Z) :- flow(X,Y), flow(Y,Z).
 
-.decl defUse( w : Write , r : Read ) output
+.decl defUse( w : Write , r : Read )
+.output defUse
 defUse(W,R) :- write(W,X), flow(W,R), read(R,X).
 ```
 In this example an instruction is either a read operation, a write operation or a jump instruction. However, to model the control flow through instructions, the `flow` relation needs to be able to cover any of those. 
 
-To model this situation, the union type `Instr` is introduced and utilized as shown above.
+To model this situation, the union type `Instr` is introduced and utilised as shown above.
 
 ## Context Sensitive Flow Graph
 The following example demonstrates one way of integrating context information into a control flow graph.
@@ -118,13 +120,14 @@ succ( "r1", "c2" , "r2" , "c2" ).
 flow(I1,C1,I2,C2) :- succ(I1,C1,I2,C2).
 flow(I1,C1,I3,C3) :- flow(I1,C1,I2,C2), flow(I2,C2,I3,C3).
 
-.decl res( a : symbol ) output
+.decl res( a : symbol )
+.output res
 res("OK")  :- flow("w1","c1","r2","c1").
 res("ERR") :- flow("w1","c1","r2","c2").
 ```
 In this example the `flow` relation describes a graph where each node consists of a pair of an instruction and some (abstract) context. Although correct, the increased number of attributes causes larger code bases, and thus an increased risk of typos leading to hard-to-identify bugs. 
 
-The fact that each node is represented by a pair of elements can be made explicit utilizing records as demonstrated next.
+The fact that each node is represented by a pair of elements can be made explicit by utilising records, as demonstrated next.
 
 ### Context Sensitive Flow Graph with Records
 The following example is a refactored version of the context sensitive flow graph example above.
@@ -150,17 +153,18 @@ succ( [ "r1", "c2" ] , [ "r2" , "c2" ] ).
 flow(a,b) :- succ(a,b).
 flow(a,c) :- flow(a,b), flow(b,c).
 
-.decl res( a : symbol ) output
+.decl res( a : symbol )
+.output res
 res("OK")  :- flow(["w1","c1"],["r2","c1"]).
 res("ERR") :- flow(["w1","c1"],["r2","c2"]).
 ```
-The type `ProgPoint` (Program Point) aggregates an instruction and an (abstract) context into a new entity which is utilized as the node type of the flow graph. Note that in this version `flow` is a simpler, binary relation and typos mixing up instructions and contexts of different program points are effectively prevented.
+The type `ProgPoint` (Program Point) aggregates an instruction and an (abstract) context into a new entity which is utilised as the node type of the flow graph. Note that in this version `flow` is a simpler, binary relation and typos mixing up instructions and contexts of different program points are effectively prevented.
 
-Also, as we will see below, the `flow` relation could now be modeled utilizing a generalized graph component, thereby inheriting a library of derived relations.
+Also, as we will see below, the `flow` relation could now be modelled utilising a generalised graph component, thereby inheriting a library of derived relations.
 
 
 ## Sequences using Recursive Records
-The following example demonstrates the utilization of recursive records for building sequences of strings over a given alphabet:
+The following example demonstrates the utilisation of recursive records for building sequences of strings over a given alphabet:
 ```
 .type Letter
 .type Seq = [ l : Letter, r : Seq ]
@@ -177,7 +181,8 @@ seq([l,s]) :- letter(l), seq(s), len(s,n), n<5.
 len(nil,0).
 len(s,n+1) :- seq(s), s = [l,r], len(r,n).
 
-.decl res( s : symbol ) output
+.decl res( s : symbol )
+.output res
 res("-") :- seq(nil).
 res("a") :- seq(["a", nil ]).
 res("b") :- seq(["b", nil ]).
@@ -193,7 +198,7 @@ The relation `seq` is defined to contain all sequences of length 5 or less over 
 Finally, the `res` relation illustrates how to create constant values for recursive record types.
 
 ## Component Inheritance
-Components provide means within Souffle's Datalog to build modular queries fostering the reuse of code.
+Components provide the means within Souffle's Datalog to build modular queries, thus fostering the reuse of code.
 ```
 .type node
 
@@ -221,21 +226,22 @@ Components provide means within Souffle's Datalog to build modular queries foste
 Net.edge("A","B").
 Net.edge("B","C").
 
-.decl res(a:node,b:node) output
+.decl res(a:node,b:node)
+.output res
 res(X,Y) :- Net.reach(X,Y).
 ```
-The given example defines a component `DiGraph` comprising of four relations: `node`, `edge`, `reach` and `clique`. Furthermore, defining rules for those relations determining their mutual relation are established utilizing ordinary Datalog rules. 
+The given example defines a component `DiGraph` comprising of four relations: `node`, `edge`, `reach` and `clique`. Furthermore, defining rules for those relations determining their mutual relation are established utilising ordinary Datalog rules. 
 
-To model a undirected graph, the definition of the `DiGraph` is extended by an additional rule making all edges reflexive. This is expressed by the derived component `Graph`, which inherits all the declarations and definitions of the `DiGraph` component and extends it by one additional rule. 
+To model an undirected graph, the definition of the `DiGraph` is extended by an additional rule making all edges reflexive. This is expressed by the derived component `Graph`, which inherits all the declarations and definitions of the `DiGraph` component and extends it by one additional rule. 
 
 Component hierarchies may be arbitrarily deep. A component may also have multiple base types, as long as their declared relations do not cause conflicts (e.g. two relations exhibiting the same name but different attributes).
 
 The `.init` directive instantiates components by creating a copy of all its contained definitions, including a leading prefix. For instance, in the given example, the component `Graph` is instantiated for the name `Net`. Thus, the relations `Net.node`, `Net.edge`, `Net.reach` and `Net.clique` will be declared and defined accordingly. Those relations may then be accessed by other rules.
 
-Note that components may also be nested. Thus, components may initialize other components within their body.
+Note that components may also be nested. Thus, components may initialise other components within their body.
 
-## Component Parametrization
-Frequently, components can be described in an abstract, generic way such that it can be utilized in a wider range of use cases. The following example extends the example above by adding a type parameter describing the node type for a graph:
+## Component Parameterisation
+Frequently, components can be described in an abstract, generic way such that it can be utilised in a wider range of use cases. The following example extends the example above by adding a type parameter describing the node type for a graph:
 ```
 .comp DiGraph<N> {
     .decl node(a:N)
@@ -270,13 +276,14 @@ resA(X,Y) :- NetA.reach(X,Y).
 NetB.edge(1,2).
 NetB.edge(2,3).
 
-.decl resB(a:number,b:number) output
+.decl resB(a:number,b:number)
+.output resB
 resB(X,Y) :- NetB.reach(X,Y).
 ```
 The type parameter `<N>` introduces an additional element that can be fixed during the instantiation of a component. This type may be an arbitrary structure, including unions, records and recursive records. As a result, a graph of numbers, a graph of symbols (or a graph of program points as mentioned in the control flow example above) can share the same implementation of the actual graph. 
 
-## Component Parametrized With Another Component
-In the following example, component `Reachability` is parametrized with a name of another component `T`. 
+## Component Parameterised With Another Component
+In the following example, component `Reachability` is parameterised with a name of another component `T`. 
 When instantiating `Reachability` one must provide actual component that will be used as `T`. 
 Component `Reachability` can use any relations from the instantiated (but yet unknown) component `T`. 
 
@@ -305,9 +312,11 @@ Component `Reachability` can use any relations from the instantiated (but yet un
 .init reach1 = Reachability<Graph1>
 .init reach2 = Reachability<Graph2>
 
-.decl res1(a:number,b:number) output
+.decl res1(a:number,b:number)
+.output res1
 res1(X,Y) :- reach1.reach(X,Y). // output (1,2), (2,3), (3,4), (1,3), (1,4), (2,4)
 
-.decl res2(a:number,b:number) output
+.decl res2(a:number,b:number)
+.output res2
 res2(X,Y) :- reach2.reach(X,Y). // output (1,2), (3,4)
 ```
