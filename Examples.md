@@ -283,9 +283,9 @@ resB(X,Y) :- NetB.reach(X,Y).
 The type parameter `<N>` introduces an additional element that can be fixed during the instantiation of a component. This type may be an arbitrary structure, including unions, records and recursive records. As a result, a graph of numbers, a graph of symbols (or a graph of program points as mentioned in the control flow example above) can share the same implementation of the actual graph. 
 
 ## Component Parameterised With Another Component
-In the following example, component `Reachability` is parameterised with a name of another component `T`. 
+In the following example, component `Reachability` is parameterised with the name of another component `T`. 
 When instantiating `Reachability` one must provide actual component that will be used as `T`. 
-Component `Reachability` can use any relations from the instantiated (but yet unknown) component `T`. 
+Component `Reachability` can use any relations from the instantiated (but as yet unknown) component `T`. 
 
 ```
 .comp Reachability<T> {
