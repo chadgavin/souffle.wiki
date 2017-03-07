@@ -48,9 +48,7 @@ brew link bison --force
 
 Note: Be careful with the search path for bison, so it points to the correct one. By default, macOS includes bison 2.3 at `/usr/bin/bison`, however brew installs the newer version to `/usr/local/bin/bison`. This can be done by prepending this directory to the path, however, this can break other systems - `PATH=/usr/local/bin:$PATH`.
 
-Currently, the `souffle-wave` preprocessor crashes in macOS, and requires to overwrite the executable in `src/` with a symlink to `cpp-X`. Currently on macOSX, brew installs cpp to `/usr/local/Cellar/gcc/6.2.0/bin/cpp-6`. This step must occur after `make`, and will be overwritten each time it is built. In order to run the tests after we overwrite `souffle-wave`, run `make check` in the `tests/` directory **instead of** running `make check` in the the base directory.
-
-In addition, [Java JDK](https://java.com/en/download/) is necessary to build the profiler of Soufflé. 
+In addition, [Java JDK](https://java.com/en/download/) is necessary for the Java Natural Interface (JNI) extension of Soufflé. 
 
 Soufflé is built by 
 
