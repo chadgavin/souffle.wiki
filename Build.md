@@ -53,9 +53,9 @@ Soufflé is built by
 
 ```
 cd souffle
-export CXX=/usr/local/bin/g++-5
+export CXX=/usr/local/bin/g++-5 # or g++-7 for new builds
 export CXXFLAGS=-fopenmp
-export SOUFFLECPP=/usr/local/bin/cpp-5
+export SOUFFLECPP=/usr/local/bin/cpp-5  # or cpp-7
 sh ./bootstrap
 ./configure
 make
