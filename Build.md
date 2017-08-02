@@ -12,6 +12,8 @@ To build and install Souffle, the following software must be installed:
 
 CLANG++ with OpenMP support can be used as an alternative for G++.
 
+G++-7 in conjunction with OpenMP is known to compile Soufflé incorrectly. Use an earlier version of G++ or do not compile with OpenMP.
+
 ### Ubuntu/Debian Build
 
 On a Ubuntu/Debian system, following command installs the necessary developer tools to compile and build Soufflé:
