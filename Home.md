@@ -2,7 +2,8 @@
 [[images/souffle.png]]
 
 This is the wiki system of the Soufflé project for implementation and design concerns. 
+
 The user manual and other information can be found [here](http://souffle-lang.github.io).
 
-* [Design Documentation](Design)
-* [Build Documentation](Build)
+* [Design Documentation](Internals)
+* [Build Documentation](build)
