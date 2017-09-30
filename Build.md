@@ -1,5 +1,7 @@
 # Building and Installation of Soufflé
 
+These are some build notes for developers only. If you are a user, please use the [documentation](http://souffle-lang.github.io).
+
 ## Pre-Build Packages
 
 Soufflé has pre-built packages for Debian and MAC OS X. You find the pre-built packages [here](http://github.com/souffle-lang/souffle/releases/latest).
@@ -85,48 +87,3 @@ to install Soufflé. By setting the path variable
  PATH=$PATH:<install-dir>/bin
 ``` 
 the Soufflé commands ```souffle``` and ```souffle-profile``` are available to the users.
-
-# Running a Simple Example 
-
-Create the following Datalog program and save it to `reachable.dl`.
-
-```
-// Type Node
-.type Node
-
-//
-// Edge
-//
-.decl Edge        (n:Node, m:Node)
-
-Edge("0","1").
-Edge("1","2").
-Edge("2","3").
-Edge("1","4").
-
-//
-// Reachable 
-//
-
-.decl Reachable   (n:Node, m:Node)
-.output Reachable
-
-Reachable(x,y)  :- Edge(x,y).
-Reachable(x,y)  :- Edge(x,z), Reachable(z,y).
-
-```
-
-This program computes a transitive closure of the input graph that is given by the set of edges (facts for relation `Edge`). The following command evaluates the program and prints the output via option `-D-`.  
-```
-souffle -D- reachable.dl
-```
-
-The command-line options for the tool are shown via command:
-
-```
-souffle -h
-```
-
-More Datalog examples can be found in the directory ```tests/evaluation/``` of the repository. 
-
-The next topic is [how to compile/execute Datalog programs](compile_execute) with Soufflé.
