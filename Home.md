@@ -1,5 +1,5 @@
-# Soufflé 
-[[images/souffle.png]]
+# Soufflé's Design and Implementation Details
+[[images/souffle.png]] 
 
 This is the wiki system of the Soufflé project for implementation and design concerns. 
 
