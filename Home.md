@@ -6,4 +6,4 @@ This is the wiki system of the Soufflé project for design and implementation co
 The user manual and other information can be found on [Souffle's github.io page](http://souffle-lang.org/docs/home/).
 
 * [Design Documentation](Internals)
-* [Build Documentation](build)
+* [Build Documentation for Developers](build)
