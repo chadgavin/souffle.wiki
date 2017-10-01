@@ -87,3 +87,46 @@ to install Soufflé. By setting the path variable
  PATH=$PATH:<install-dir>/bin
 ``` 
 the Soufflé commands ```souffle``` and ```souffle-profile``` are available to the users.
+
+## Information from old readme file
+
+## How to compile and install 
+
+Follow the steps below to compile and install Soufflé on a UNIX system:
+
+1.  Install the needed dependencies. G++ 4.8 or greater is recommended to compile Soufflé. openjdk-7 can be used if openjdk-8 is not available on your platform.
+
+```
+apt-get install build-essential pkg-config
+apt-get install autoconf automake bison doxygen flex g++ git graphviz libsqlite3-dev libtool libncurses5-dev lsb-release make openjdk-8-jdk git zlib1g-dev
+```
+
+2.  Run `sh ./bootstrap` to generate configure files 
+
+3.  For Linux users, skip this point. MAC OS X does not have OpenMP nor a bison version 3.0.2 or higher installed.
+    We recommend [brew](http://brew.sh) to install the required tools to build Soufflé. Run the following commands prior to executing `./configure`:
+
+```
+     brew update                
+     brew reinstall gcc --without-multilib                
+     brew install bison  
+     brew install boost
+     brew link bison --force
+     brew install libtool automake
+     export CXX=/usr/local/bin/g++-5                
+     export CXXFLAGS=-fopenmp                
+     export SOUFFLECPP=/usr/local/bin/cpp-5
+     export BISON=/usr/local/opt/bison/bin/bison
+```
+
+4.  Run `./configure`
+
+5.  Run `make` to build the executable of Soufflé
+
+6.  Test the executable with `make check` to check whether the compilation of Soufflé succeeded.
+
+7.  Run `make install`
+
+    This command will create the directories and install files in `${DESTDIR}${prefix}` for system-wide use in your system.
+
+
