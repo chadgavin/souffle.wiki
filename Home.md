@@ -7,3 +7,4 @@ The user manual and other information can be found on [Souffle's github.io page]
 
 * [Design Documentation](Internals)
 * [Build Documentation for Developers](build)
+* [Discussions](discussions)
