@@ -6,7 +6,7 @@ The relational algebra machine has its own representation.
 
 ## Ram Node
 
-[[images/Ram/RanNode.png]]
+[[images/Ram/RamNode.png]]
 
 RamNode is the basic unit that forms a RAM program.  
 Each RamNode has a Type attribute, indicate the Node types, used by the RamVisitor to defer the correct visitor method.
@@ -155,7 +155,7 @@ Holds a list of statements that should be executed in parallel.
 
 - - - -
 
-[[iamges/Ram/RamRelationStatement.png]]
+[[images/Ram/RamRelationStatement.png]]
 
 ## RamRelationStatement
 ### RamCreate
