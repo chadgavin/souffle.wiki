@@ -19,13 +19,14 @@ Each RamNode has a Type attribute, indicate the Node types, used by the RamVisit
 [[images/Ram/RamCondition.png]]
 
 ### RamConjunction
-For a RamConjunction node, the interpreter checks if two operands (Both are as well a RamCondition Node) evaluated to true. The conjunction support short circuit, therefore rhs won't be evaluated if lhs is false.
+This class represents a conjunction of two __RamCondition__. True if both conditions are true. Support short circuit.
 
 ### RamConstraint
-A RamConstraint holds two RamValue, lhs and rhs, as well as a logical operator such as ‘<‘ and ‘==‘. Upon finish, the execution return a boolean value indicates if the constraint holds.
+This class holds two _RamExpression_ operands, has various logic operators ('<', '==', etc).
+This class represents a constraint condition, should be evaluated to true if the constraint holds between two operands.
 
 ### RamEmptinessCheck
-Check if the target relation is empty in the environment.
+This class holds a target relation, represents an emptiness check operation on the target relation.
 
 ### RamNegation
 RamNegation holds another RamCondition node, whose evaluation result will be negated by RamNegation. 
@@ -34,36 +35,39 @@ RamNegation holds another RamCondition node, whose evaluation result will be neg
 Abstract class for existence check.
 
 #### RamExistenceCheck
-Check if the target tuple exits in a relation.
+In addition to a target relation, it also has an array of _RamExpression_ called __values__, which serves as a pattern. 
+This classe represents a check operation on the target relation against the given pattern. Should be evaluated to true if any tuple in the target relation matches the pattern.
 
 #### RamProvenanceExistenceCheck
 Similar to the RamExistenceCheck.
 
 - - - -
 
-## RamExpress
+## RamExpression
 
 [[images/Ram/RamExpression.png]]
 
-An abstract class for expressions in RAM.
+Represents an expression in RAM program.
 
 ### RamIntrinsicOperator
-Operators for the intrinsic functor. Including unary, binary, ternary functors and their operands.
+Representing a unary / binary / ternary operation that applies to the arguments.
 
 ### RamNumber
 Represent a numeric value in RAM.
 
 ### RamPack
-Pack record operation.
+A pack operation. Pack the results __arguments__ into a reference.
 
 ### RamArgument
 Subroutine arguments.
 
 ### RamAutoIncrement
-Increase the counter in the Interpreter and return its value.
+Evaluating this expression should increase the RAM's counter by one.
 
 ### RamElementAccess
-Get the tuple depends on the identifier and element number.
+This class represents a select action.
+The element to be selected is located in the program's run time environment, identified by
+__identifier__ and __element__ attributes.
 
 ### RamArgument
 Access arguments of a subroutine.
@@ -77,10 +81,8 @@ Check [here](https://souffle-lang.github.io/docs/functors/)
 
 [[images/Ram/RamOperation.png]]
 
-RamOperation is the abstract class for all relational algebra operations. 
-
 ### RamProject
-A RamProject node holds a target relation and a value for projection. During execution, the Interpreter evaluates each value and insert it into the target relation.
+Project the result of __expressions__ into the target relation.
 
 ### RamReturn
 A statement for returning from the subroutine. 
@@ -92,19 +94,20 @@ A statement for returning from the subroutine.
 
 [[images/Ram/RamNestedOperation.png]]
 
-A RamNestedOperation holds a nestedOperation.
+This class represents an operation which has a nested operation. 
 
 ### RamFilter
-For a RamFilter node, the interpreter will check if the condition in the node is satisfied, and if so, continue to execute the nestedOperation.
+A nested operation. A list of tuples that satisfied the __condition__ will be filtered out. Then apply __nestedOperation__ on those tuples.
 
 ### RamSearch
- An abstract class for search and lookup operations.
+This class represents a search action.
+
 
 #### RamAggregate
-An aggregate operation can be thought of as a pre-defined function, see the example [here](https://souffle-lang.github.io/docs/aggregates/).  
+An aggregate operation, see the example [here](https://souffle-lang.github.io/docs/aggregates/).  
 
-#### RamLookUp
-Lookup a particular element within a record in the environment.
+#### ~~RamLookUp~~
+~~Lookup a particular element within a record in the environment.~~
 
 - - - -
 
@@ -112,13 +115,14 @@ Lookup a particular element within a record in the environment.
 
 [[images/Ram/RamRelationSearch.png]]
 
-An abstract class for relation search.
+This class represents a search action on a specific relation.
 
 ### RamScan
-RamScan enumerates all tuples in a relation. 
+Perform __nestedOperation__ on all tuples in the target relation.
 
 ### RamIndexScan
-Only find those that match the queryPattern.
+Perform __nestedOperation__ on all tuples in the target relation that match the
+pattern __queryPattern__.
 
 - - - -
 
@@ -127,48 +131,62 @@ Only find those that match the queryPattern.
 [[images/Ram/RamStatement.png]]
 
 ### RamLoop
-RamLoop holds another RamStatement as body and executes the body until it hits a RamExit node that evaluated to true.
+This class represents an infinite loop, the body should be evaluated infinitely. 
+A RamLoop instance should always have at least one RamExit object inside of __body__.
+See _RamExit_.
 
 ### RamExit
-This node holds a RamCondition. Upon return true, it let the interpreter exit the RamLoop.
+Represent a terminate condition.  
+This statement should always occur inside a _RamLoop_ and will cause the loop to terminate if the _RamCondition_ is true.
 
 ### RamMerge
-RamMerge holds two RamRelationRef, it unions two relations.
+A merge operation, merge the tuples from the source relation into the target relation.
 
 ### RamSequence
-Holds a list of RamStatement instances.
+This class holds a list of _RamStatement_ that should be executed in sequence.
 
 ### RamStratum
-A RamStratum holds a RamStatement as the body. This node indicates the program just enter into the next stratum.
+This class represents the strata of the program.
 
 ### RamQuery
-Holds a RamCondition and a RamOperation. Represent a general relation algebra query.  
+This clas represents the start of a RAM query operation. Please check RamOperation.
 
 ### RamSwap
-Swap the content of two relations.
+A swap operation, swap the content of two relations.
 
 ### RamDebugInfo, RamLogTimer
 Profiling and debugging purpose.
 
 ### RamParallel
-Holds a list of statements that should be executed in parallel.
+This class hold a list of _RamStatement_ that should be executed in parallel.
 
 - - - -
 
+## RamRelationStatement
+
 [[images/Ram/RamRelationStatement.png]]
 
-## RamRelationStatement
+Statements that take on a specific relation.
+
 ### RamCreate
-Create a relation in the environment. 
+A create action. Represent a creation of a new relation.
+
 ### RamDrop
-Delete a relation in the environment.
+A remove operation. Remove the target relation.
+
 ### RamClear
-Clean all the content in a relation.
+A clear operation. Clean the content in a target relation.
+
 ### RamFact
-Insert a fact into the target relation.
+Represents a fact in a relation.
+
 ### RamLoad
-Load data into a relation from given IO.
+This class hold a list of IOs, this class represents a write action.
+Output the content of a _RamRelationReference_ through the IOs.
+
 ### RamStore
-Store data from a relation into given IO.
+This class hold a list of IOs, this class represents a read action. 
+Read the content through IOs and store in the target _RamRelationReference_.
+
 ### RamLogSize
 Debugging and profiling purpose.
