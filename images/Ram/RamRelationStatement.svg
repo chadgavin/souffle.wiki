@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="958.3333px" preserveAspectRatio="none" style="width:6385px;height:958px;" version="1.1" viewBox="0 0 6385 958" width="6385.4167px" zoomAndPan="magnify"><defs><filter height="300%" id="f11zr5iptzojra" width="300%" x="-1" y="-1"><feGaussianBlur result="blurOut" stdDeviation="10.416666666666666"/><feColorMatrix in="blurOut" result="blurOut2" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .4 0"/><feOffset dx="20.833333333333332" dy="20.833333333333332" in="blurOut2" result="blurOut3"/><feBlend in="SourceGraphic" in2="blurOut3" mode="normal"/></filter></defs><g><!--class RamRelationStatement--><rect fill="#FEFECE" filter="url(#f11zr5iptzojra)" height="274.8617" id="RamRelationStatement" style="stroke: #A80036; stroke-width: 7.8125;" width="1489.5833" x="2549.4792" y="41.6667"/><text fill="#000000" font-family="sans-serif" font-size="62.5" lengthAdjust="spacingAndGlyphs" textLength="750" x="2919.2708" y="125.7222">RamRelationStatement</text><line style="stroke: #A80036; stroke-width: 7.8125;" x1="2554.6875" x2="4033.8542" y1="166.5039" y2="166.5039"/><text fill="#000000" font-family="sans-serif" font-size="57.2917" lengthAdjust="spacingAndGlyphs" textLength="1427.0833" x="2580.7292" y="240.5167">-unique_ptr&lt;RemRelationReference&gt; relationRef</text><line style="stroke: #A80036; stroke-width: 7.8125;" x1="2554.6875" x2="4033.8542" y1="274.8617" y2="274.8617"/><!--class RamCreate--><rect fill="#FEFECE" filter="url(#f11zr5iptzojra)" height="208.1706" id="RamCreate" style="stroke: #A80036; stroke-width: 7.8125;" width="390.625" x="31.25" y="664.0625"/><text fill="#000000" font-family="sans-serif" font-size="62.5" lengthAdjust="spacingAndGlyphs" textLength="359.375" x="46.875" y="748.1181">RamCreate</text><line style="stroke: #A80036; stroke-width: 7.8125;" x1="36.4583" x2="416.6667" y1="788.8997" y2="788.8997"/><line style="stroke: #A80036; stroke-width: 7.8125;" x1="36.4583" x2="416.6667" y1="830.5664" y2="830.5664"/><!--class RamLoad--><rect fill="#FEFECE" filter="url(#f11zr5iptzojra)" height="274.8617" id="RamLoad" style="stroke: #A80036; stroke-width: 7.8125;" width="1078.125" x="604.1667" y="630.2083"/><text fill="#000000" font-family="sans-serif" font-size="62.5" lengthAdjust="spacingAndGlyphs" textLength="296.875" x="994.7917" y="714.2639">RamLoad</text><line style="stroke: #A80036; stroke-width: 7.8125;" x1="609.375" x2="1677.0833" y1="755.0456" y2="755.0456"/><text fill="#000000" font-family="sans-serif" font-size="57.2917" lengthAdjust="spacingAndGlyphs" textLength="1015.625" x="635.4167" y="829.0583">-vector&lt;IODirectives&gt; ioDirectives</text><line style="stroke: #A80036; stroke-width: 7.8125;" x1="609.375" x2="1677.0833" y1="863.4033" y2="863.4033"/><!--class RamStore--><rect fill="#FEFECE" filter="url(#f11zr5iptzojra)" height="274.8617" id="RamStore" style="stroke: #A80036; stroke-width: 7.8125;" width="1078.125" x="1864.5833" y="630.2083"/><text fill="#000000" font-family="sans-serif" font-size="62.5" lengthAdjust="spacingAndGlyphs" textLength="317.7083" x="2244.7917" y="714.2639">RamStore</text><line style="stroke: #A80036; stroke-width: 7.8125;" x1="1869.7917" x2="2937.5" y1="755.0456" y2="755.0456"/><text fill="#000000" font-family="sans-serif" font-size="57.2917" lengthAdjust="spacingAndGlyphs" textLength="1015.625" x="1895.8333" y="829.0583">-vector&lt;IODirectives&gt; ioDirectives</text><line style="stroke: #A80036; stroke-width: 7.8125;" x1="1869.7917" x2="2937.5" y1="863.4033" y2="863.4033"/><!--class RamClear--><rect fill="#FEFECE" filter="url(#f11zr5iptzojra)" height="208.1706" id="RamClear" style="stroke: #A80036; stroke-width: 7.8125;" width="338.5417" x="3125" y="664.0625"/><text fill="#000000" font-family="sans-serif" font-size="62.5" lengthAdjust="spacingAndGlyphs" textLength="307.2917" x="3140.625" y="748.1181">RamClear</text><line style="stroke: #A80036; stroke-width: 7.8125;" x1="3130.2083" x2="3458.3333" y1="788.8997" y2="788.8997"/><line style="stroke: #A80036; stroke-width: 7.8125;" x1="3130.2083" x2="3458.3333" y1="830.5664" y2="830.5664"/><!--class RamDrop--><rect fill="#FEFECE" filter="url(#f11zr5iptzojra)" height="208.1706" id="RamDrop" style="stroke: #A80036; stroke-width: 7.8125;" width="328.125" x="3645.8333" y="664.0625"/><text fill="#000000" font-family="sans-serif" font-size="62.5" lengthAdjust="spacingAndGlyphs" textLength="296.875" x="3661.4583" y="748.1181">RamDrop</text><line style="stroke: #A80036; stroke-width: 7.8125;" x1="3651.0417" x2="3968.75" y1="788.8997" y2="788.8997"/><line style="stroke: #A80036; stroke-width: 7.8125;" x1="3651.0417" x2="3968.75" y1="830.5664" y2="830.5664"/><!--class RamFact--><rect fill="#FEFECE" filter="url(#f11zr5iptzojra)" height="274.8617" id="RamFact" style="stroke: #A80036; stroke-width: 7.8125;" width="1437.5" x="4158.8542" y="630.2083"/><text fill="#000000" font-family="sans-serif" font-size="62.5" lengthAdjust="spacingAndGlyphs" textLength="281.25" x="4736.9792" y="714.2639">RamFact</text><line style="stroke: #A80036; stroke-width: 7.8125;" x1="4164.0625" x2="5591.1458" y1="755.0456" y2="755.0456"/><text fill="#000000" font-family="sans-serif" font-size="57.2917" lengthAdjust="spacingAndGlyphs" textLength="1375" x="4190.1042" y="829.0583">-vector&lt;unique_ptr&lt;RamExpression&gt;&gt; values</text><line style="stroke: #A80036; stroke-width: 7.8125;" x1="4164.0625" x2="5591.1458" y1="863.4033" y2="863.4033"/><!--class RamLogSize--><rect fill="#FEFECE" filter="url(#f11zr5iptzojra)" height="274.8617" id="RamLogSize" style="stroke: #A80036; stroke-width: 7.8125;" width="552.0833" x="5778.6458" y="630.2083"/><text fill="#000000" font-family="sans-serif" font-size="62.5" lengthAdjust="spacingAndGlyphs" textLength="380.2083" x="5864.5833" y="714.2639">RamLogSize</text><line style="stroke: #A80036; stroke-width: 7.8125;" x1="5783.8542" x2="6325.5208" y1="755.0456" y2="755.0456"/><text fill="#000000" font-family="sans-serif" font-size="57.2917" lengthAdjust="spacingAndGlyphs" textLength="489.5833" x="5809.8958" y="829.0583">-string message</text><line style="stroke: #A80036; stroke-width: 7.8125;" x1="5783.8542" x2="6325.5208" y1="863.4033" y2="863.4033"/><!--link RamRelationStatement to RamCreate--><path d="M2522.0672,244.4599 C1956.1021,306.3552 1174.4323,422.1307 513.0208,630.2083 C483.0047,639.651 452.1542,651.7318 422.3281,664.8068 " fill="none" id="RamRelationStatement-RamCreate" style="stroke: #A80036; stroke-width: 5.208333333333333;"/><polygon fill="#A80036" points="2548.8536,241.5531,2500.0042,225.8999,2522.9641,244.3634,2504.5006,267.3232,2548.8536,241.5531" style="stroke: #A80036; stroke-width: 5.208333333333333;"/><!--link RamRelationStatement to RamLoad--><path d="M2762.224,325.2594 C2422.2958,418.2667 1984.1177,538.1557 1649.3542,629.7495 " fill="none" id="RamRelationStatement-RamLoad" style="stroke: #A80036; stroke-width: 5.208333333333333;"/><polygon fill="#A80036" points="2788.588,318.0464,2737.8767,310.3227,2763.4696,324.9191,2748.8732,350.5121,2788.588,318.0464" style="stroke: #A80036; stroke-width: 5.208333333333333;"/><!--link RamRelationStatement to RamStore--><path d="M3061.2448,333.6755 C2922.4182,425.4146 2747.6583,540.899 2613.1964,629.7542 " fill="none" id="RamRelationStatement-RamStore" style="stroke: #A80036; stroke-width: 5.208333333333333;"/><polygon fill="#A80036" points="3083.2052,319.1635,3032.6117,327.6247,3061.4786,333.5205,3055.5828,362.3873,3083.2052,319.1635" style="stroke: #A80036; stroke-width: 5.208333333333333;"/><!--link RamRelationStatement to RamClear--><path d="M3294.2708,347.0979 C3294.2708,448.6708 3294.2708,575.1818 3294.2708,662.8932 " fill="none" id="RamRelationStatement-RamClear" style="stroke: #A80036; stroke-width: 5.208333333333333;"/><polygon fill="#A80036" points="3294.2708,319.1635,3273.4375,366.0385,3294.2708,345.2052,3315.1042,366.0385,3294.2708,319.1635" style="stroke: #A80036; stroke-width: 5.208333333333333;"/><!--link RamRelationStatement to RamDrop--><path d="M3434.1391,339.3349 C3524.2224,442.1573 3638.7958,572.9328 3717.6104,662.8932 " fill="none" id="RamRelationStatement-RamDrop" style="stroke: #A80036; stroke-width: 5.208333333333333;"/><polygon fill="#A80036" points="3416.4667,319.1635,3431.6867,368.1497,3433.6278,338.7509,3463.0265,340.6919,3416.4667,319.1635" style="stroke: #A80036; stroke-width: 5.208333333333333;"/><!--link RamRelationStatement to RamFact--><path d="M3692.9328,327.8745 C3942.2911,420.5635 4261.349,539.1604 4505.5172,629.9203 " fill="none" id="RamRelationStatement-RamFact" style="stroke: #A80036; stroke-width: 5.208333333333333;"/><polygon fill="#A80036" points="3667.4938,318.4182,3704.1725,354.2785,3691.9035,327.4918,3718.6903,315.2229,3667.4938,318.4182" style="stroke: #A80036; stroke-width: 5.208333333333333;"/><!--link RamRelationStatement to RamLogSize--><path d="M4066.7214,289.5167 C4540.1135,365.5365 5155.7406,480.0813 5690.1042,630.2083 C5718.7734,638.263 5748.3573,647.626 5777.6953,657.6094 " fill="none" id="RamRelationStatement-RamLogSize" style="stroke: #A80036; stroke-width: 5.208333333333333;"/><polygon fill="#A80036" points="4040.026,285.2464,4083.0215,313.2229,4065.7407,289.3601,4089.6035,272.0794,4040.026,285.2464" style="stroke: #A80036; stroke-width: 5.208333333333333;"/><!--
+@startuml RamRelationStatement
+hide circle
+skinparam classAttributeIconSize 0
+skinparam dpi 500
+hide circle
+skinparam classAttributeIconSize 0
+
+class RamRelationStatement
+class RamCreate
+class RamLoad
+class RamStore
+class RamClear
+class RamDrop
+class RamFact
+class RamLogSize
+
+RamRelationStatement <- - RamCreate
+RamRelationStatement <- - RamLoad
+RamRelationStatement <- - RamStore
+RamRelationStatement <- - RamClear
+RamRelationStatement <- - RamDrop
+RamRelationStatement <- - RamFact
+RamRelationStatement <- - RamLogSize
+
+class RamRelationStatement {
+    - unique_ptr<RemRelationReference> relationRef
+}
+
+class RamLoad {
+    - vector<IODirectives> ioDirectives
+}
+
+class RamStore {
+    - vector<IODirectives> ioDirectives
+}
+
+class RamFact {
+    - vector<unique_ptr<RamExpression>> values
+}
+
+class RamLogSize {
+    - string message
+}
+@enduml
+
+PlantUML version 1.2019.04(Sat Mar 30 02:44:36 AEDT 2019)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Java Version: 10.0.2+13-Ubuntu-1ubuntu0.18.04.4
+Operating System: Linux
+OS Version: 4.15.0-47-generic
+Default Encoding: UTF-8
+Language: en
+Country: AU
+--></g></svg>
