@@ -2,7 +2,7 @@
 
 These are some build notes for developers only. If you are a user, please use the [documentation](http://souffle-lang.github.io).
 
-## Pre-Build Packages
+## Pre-Built Packages
 
 Soufflé has pre-built packages for Debian and MAC OS X. You find the pre-built packages [here](http://github.com/souffle-lang/souffle/releases/latest).
 
@@ -10,23 +10,21 @@ Soufflé has pre-built packages for Debian and MAC OS X. You find the pre-built 
 
 To build and install Souffle, the following software must be installed:
 
-* Make, Autoconf tools, GNU G++ supporting C++11 and OpenMP (from version 4.8), Bison (from version 3.0.2), Flex, DoxyGen, Java JDK
-
-CLANG++ with OpenMP support can be used as an alternative for G++.
+* Make, Autoconf tools, Bison (from version 3.0.2), Flex, DoxyGen
 
 ### Ubuntu/Debian Build
 
 On a Ubuntu/Debian system, following command installs the necessary developer tools to compile and build Soufflé:
 
 ```
-sudo apt-get install autoconf automake bison build-essential doxygen flex g++ git libncurses5-dev libsqlite3-dev libtool make mcpp pkg-config python zlib1g-dev
+sudo apt-get install autoconf automake bison build-essential doxygen flex g++ git libncurses5-dev libtool libsqlite3-dev make mcpp python sqlite zlib1g-dev
 ```
 If clang++ is used to build Soufflé, then the libomp-dev package may also be required if support of parallel execution is needed.
 ```
 sudo apt-get install libomp-dev
 ```
 
-Note that the Ubuntu/Debian version needs to be recent such that G++ 4.8 is part of the standard distribution.
+Note that the Ubuntu/Debian version needs to be recent enough such that G++ 5.0 is part of the standard distribution.
 
 The Soufflé project follows automake/autoconf conventions for configuring, installing and building software. To configure, build, test, and install the project, type:
 ```
@@ -49,15 +47,10 @@ brew link bison --force
 
 Note: Be careful with the search path for bison, so it points to the correct one. By default, macOS includes bison 2.3 at `/usr/bin/bison`, however brew installs the newer version to `/usr/local/bin/bison`. This can be done by prepending this directory to the path, however, this can break other systems - `PATH=/usr/local/bin:$PATH`.
 
-In addition, [Java JDK](https://java.com/en/download/) is necessary for the Java Natural Interface (JNI) extension of Soufflé. 
-
 Soufflé is built by 
 
 ```
 cd souffle
-export CXX=/usr/local/bin/g++-7 # use the version of g++ installed by brew
-export CXXFLAGS=-fopenmp
-export SOUFFLECPP=/usr/local/bin/cpp-7 # use the version of cpp installed by brew
 sh ./bootstrap
 ./configure
 make
@@ -72,9 +65,9 @@ With
 numerous unit tests and regression tests are performed. This may take up to 45min.
 However, this may be sped up with, for instance:
 ```
-TESTSUITEFLAGS=-j8 make check
+TESTSUITEFLAGS=-j8 make check -j8
 ```
-which will run 8 jobs at a time.
+which will compile with 8 jobs at a time, then run the testing framework with 8 jobs in parallel.
 
 ### Installing Soufflé 
 
@@ -94,11 +87,11 @@ the Soufflé commands ```souffle``` and ```souffle-profile``` are available to t
 
 Follow the steps below to compile and install Soufflé on a UNIX system:
 
-1.  Install the needed dependencies. G++ 4.8 or greater is recommended to compile Soufflé. openjdk-7 can be used if openjdk-8 is not available on your platform.
+1.  Install the needed dependencies. G++ 5.0 or greater is recommended to compile Soufflé.
 
 ```
 apt-get install build-essential pkg-config
-apt-get install autoconf automake bison doxygen flex g++ git graphviz libsqlite3-dev libtool libncurses5-dev lsb-release make openjdk-8-jdk git zlib1g-dev
+apt-get install autoconf automake bison doxygen flex g++ git graphviz libsqlite3-dev libtool libncurses5-dev lsb-release make git zlib1g-dev
 ```
 
 2.  Run `sh ./bootstrap` to generate configure files 
@@ -107,16 +100,12 @@ apt-get install autoconf automake bison doxygen flex g++ git graphviz libsqlite3
     We recommend [brew](http://brew.sh) to install the required tools to build Soufflé. Run the following commands prior to executing `./configure`:
 
 ```
-     brew update                
-     brew reinstall gcc --without-multilib                
-     brew install bison  
-     brew install boost
-     brew link bison --force
-     brew install libtool automake
-     export CXX=/usr/local/bin/g++-5                
-     export CXXFLAGS=-fopenmp                
-     export SOUFFLECPP=/usr/local/bin/cpp-5
-     export BISON=/usr/local/opt/bison/bin/bison
+brew update
+brew install autoconf automake bison libffi libtool mcpp pkg-config
+brew reinstall gcc
+brew link bison --force
+brew link libffi --force
+export PKG_CONFIG_PATH=/usr/local/opt/libffi/lib/pkgconfig/
 ```
 
 4.  Run `./configure`
@@ -147,7 +136,7 @@ sh ./bootstrap
 # create gcc debug build directory
 mkdir build_gcc_debug
 cd build_gcc_debug
-CXX=g++-5 BUILD_TYPE=Debug ../configure
+CXX=g++-5 ../configure --enable-debug
 make -j4
 cd ..
 
@@ -161,7 +150,7 @@ cd ..
 # create clang release build directory
 mkdir build_clang_release
 cd build_clang_release
-CXX=clang++-3.6 ../configure
+CXX=clang++-4.0 ../configure
 make -j4
 cd ..
 ```
