@@ -189,3 +189,6 @@ testsuite <case_nr>
 ```
 
 can be used.
+
+# Style guide
+[Style guide](https://github.com/souffle-lang/souffle/wiki/Souffle-style-guide)
