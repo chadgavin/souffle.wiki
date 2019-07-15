@@ -1,4 +1,4 @@
-## High-Level Ast Transformations
+## High-Level AST Transformations
 
 ### Materialisation of Aggregates in `MaterializeAggregationQueries`
 
