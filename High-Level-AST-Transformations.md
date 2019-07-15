@@ -27,7 +27,7 @@ This is because `A(n)` is required to give the variable `n` the appropriate grou
 
 ### Correctness of Materialisation
 
-Let 
+To see that this transformation is correct, we need to check that a rule that is transformed by `MaterializeAggregationQueries` remains semantically equivalent.
 
 ```
 B(n, x) :- A(n), x = sum z : { ..., z < n }.
