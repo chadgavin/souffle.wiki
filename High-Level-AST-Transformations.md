@@ -1,5 +1,7 @@
 ### Materialisation of Aggregates in `MaterializeAggregationQueries`
 
+The purpose of this transformation is to allow for intermediate results of an aggregate query to be computed and saved in an auxiliary table. Without this transformation, it is not possible to write aggregates with complex bodies that rely on outer scope groundings. 
+
 An aggregate will undergo materialisation when it has a complex body. A body is considered complex when it contains more than one literal. This is an example of an aggregate which has a complex body.
 
 `B(x) :- A(n), x = sum z : { C(z), z < 10 }. `
