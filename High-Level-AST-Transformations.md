@@ -1,5 +1,3 @@
-## High-Level AST Transformations
-
 ### Materialisation of Aggregates in `MaterializeAggregationQueries`
 
 An aggregate will undergo materialisation when it has a complex body. A body is considered complex when it contains more than one literal. This is an example of an aggregate which has a complex body.
