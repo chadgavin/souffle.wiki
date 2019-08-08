@@ -13,6 +13,6 @@ Code coverage results from the Jenkins tests are passed to [Codecov](https://cod
 
 # Deployment
 ## Github
-Builds from a successfully merged pull request will be added to the souffle-lang repositories on the Github [Releases page](https://github.com/souffle-lang/souffle/releases/).
+When a release is made, packages will be built and added to the GitHub [Releases page](https://github.com/souffle-lang/souffle/releases/).
 ## Bintray
 Builds from a successfully merged pull request will be added to the souffle-lang repositories on [BinTray](https://bintray.com/souffle-lang).
