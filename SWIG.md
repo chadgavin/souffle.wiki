@@ -30,7 +30,7 @@ You are now able to use the SwigInterface to create an instance of the input fil
 
 `p.finalize();   ` 
 
-Compile your program and run your program with -D option to specify the directory of your SwigInterface
+Compile your program and run it with the -D option to specify the directory of your SwigInterface
 
 `java -Djava.library.path=<path of SwigInterface> <.java>`
 
