@@ -20,7 +20,7 @@ MAC users may need to add this instead
 
 You are now able to use the SwigInterface to create an instance of the input file to be loaded and run.
 
-`SWIGSouffleProgram p = SwigInterface.newInstance("family")`
+`SWIGSouffleProgram p = SwigInterface.newInstance("<name of .dl file without extension>")`
 
 `p.loadAll(".");`
 
@@ -35,3 +35,17 @@ Compile your program and run it with the -D option to specify the directory of y
 `java -Djava.library.path=<path of SwigInterface> <.java>`
 
 ### Running it in Python
+To use the interface in your Python program, add at the top of the file
+`import SwigInterface`
+
+You are now able to use the SwigInterface to create an instance of the input file to be loaded and run.
+
+`p=SwigInterface.newInstance("<name of .dl file without extension>")`
+
+`p.loadAll('.')`
+
+`p.run()`
+
+`p.printAll('.')`
+
+Run your program to see the outputted CSV files.
