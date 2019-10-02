@@ -50,3 +50,12 @@ You are now able to use the SwigInterface to create an instance of the input fil
 `p.printAll('.')`
 
 Run your program to see the outputted CSV files.
+
+## Supported functions
+`newInstance("<name of .dl file without extension>")`:
+
+`loadAll("<input directory>")`:
+
+`run()`:
+
+`printAll("<output directory>")`:
