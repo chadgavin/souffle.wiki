@@ -41,7 +41,7 @@ To use the interface in your Python program, add at the top of the file
 
 You are now able to use the SwigInterface to create an instance of the input file to be loaded and run.
 
-`p=SwigInterface.newInstance("<name of .dl file without extension>")`
+`p = SwigInterface.newInstance("<name of .dl file without extension>")`
 
 `p.loadAll('.')`
 
