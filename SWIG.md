@@ -57,13 +57,16 @@ This command creates a new instance from a Datalog file.
 
 `newInstance("<name of .dl file without extension>")`:
 
+
 This command load all relations.
 
 `loadAll("<input directory>")`:
 
+
 This command executes the Datalog program.
 
 `run()`:
+
 
 This command prints all relations.
 
