@@ -52,22 +52,11 @@ You are now able to use the SwigInterface to create an instance of the input fil
 Run your program to see the outputted CSV files.
 
 ## Supported functions
-
-This command creates a new instance from a Datalog file.
-
-`newInstance("<name of .dl file without extension>")`:
+`newInstance("<name of .dl file without extension>")`: creates a new instance from a Datalog file
 
 
-This command load all relations.
+`loadAll("<input directory>")`: loads all input relations
 
-`loadAll("<input directory>")`:
+`run()`: executes the Datalog program
 
-
-This command executes the Datalog program.
-
-`run()`:
-
-
-This command prints all relations.
-
-`printAll("<output directory>")`:
+`printAll("<output directory>")`: prints all output relations
