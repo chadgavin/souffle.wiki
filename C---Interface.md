@@ -41,7 +41,7 @@ Place integers/symbols into the relation using << operator.
 The arity and the data type of the variables have to follow the relation "my-rel" correspondingly.  
 `       newTuple << "TestData" << 10; `  
 
-`       rel->insert(newTuple);` :insert tuple into relation <rel-name>  
+`       rel->insert(newTuple);` : insert tuple into relation <rel-name>  
 `   }`  
  
 
@@ -52,8 +52,8 @@ A Soufflé program is executed invoking the  `run()` method, e.g..,
 `   #include "souffle/SouffleInterface.h"`
 
 `   if(souffle::SouffleProgram *prog=souffle::ProgramFactory::newInstance("<name>")) { `  
-`       prog->loadAll(".");` :load from current directory  
-`       prog->run();` :run catalog program  
+`       prog->loadAll(".");` : load from current directory  
+`       prog->run();` : run catalog program  
 `       /* retrieve data from output relations */`  
 `       delete prog;`  
 `   } else {`  
@@ -80,10 +80,10 @@ Alternatively, the method `prog->printAll()` writes the contents of the output r
 Check whether a tuple exists in the relation by using the `contains()` method.
 
 `   if(souffle::Relation *rel = prog->souffle::getRelation("<my-rel>")) { `  
-`       tuple test(rel); ` :Create a tuple for further checking  
+`       tuple test(rel); ` : Create a tuple for further checking  
 `       test << "A" << 123; `  
 
-`       if (rel->contains(test)) { ` :Check if "my-rel" contain a tuple {"A", 123}  
+`       if (rel->contains(test)) { ` : Check if "my-rel" contain a tuple {"A", 123}  
 `           ... `  
 `       } `  
 `   } `  
