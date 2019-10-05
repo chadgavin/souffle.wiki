@@ -38,7 +38,7 @@ Alternatively, the data can be pushed into the input relations by using the `ins
 `   souffle::tuple newTuple(rel); ` :create  tuple for the relation  
 
 place integers / symbols into the relation using << operator
-the arity and the data type of the variables have to follow the relation "<my-rel>" correspondingly.  
+the arity and the data type of the variables have to follow the relation "my-rel" correspondingly.  
 `   newTuple << "TestData" << 10; `  
 
 `  rel->insert(newTuple);` :insert tuple into relation <rel-name>  
@@ -79,14 +79,14 @@ Alternatively, the method `prog->printAll()` writes the contents of the output r
 
 Check whether a tuple exists in the relation by using the `contains()` method.
 
-`     if(souffle::Relation *rel = prog->souffle::getRelation("<my-rel>")) {`  
-`         tuple test(rel);` :Create a tuple for further checking  
-`         test << "A" << 123;`  
-`         `  
-`         if (rel->contains(test)) {` :Check if "<my-rel>" contain a tuple {"A", 123}  
-`             ...`  
-`         }`  
-`     }`  
+`     if(souffle::Relation *rel = prog->souffle::getRelation("<my-rel>")) { `  
+`         tuple test(rel); ` :Create a tuple for further checking  
+`         test << "A" << 123; `  
+
+`         if (rel->contains(test)) { ` :Check if "my-rel" contain a tuple {"A", 123}  
+`             ... `  
+`         } `  
+`     } `  
 
 Alternatively, the method `size()` indicate the number of tuples in a relation, the method `getSignature()` return
 the attributes type of the relation.
