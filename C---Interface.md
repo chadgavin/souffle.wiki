@@ -34,11 +34,11 @@ Data of input relations may be read from CSV files. This functionality is execut
 The directory `<dir>` represents the input directory where the input files of the relations are located. 
 Alternatively, the data can be pushed into the input relations by using the `insert()` method.   
 
-`   if(souffle::Relation *rel = prog->getRelation("<rel-name>")) { ` :get relation reference  
-`       souffle::tuple newTuple(rel); ` :create  tuple for the relation  
+`   if(souffle::Relation *rel = prog->getRelation("<rel-name>")) { ` : get relation reference  
+`       souffle::tuple newTuple(rel); ` : create  tuple for the relation  
 
-place integers / symbols into the relation using << operator
-the arity and the data type of the variables have to follow the relation "my-rel" correspondingly.  
+Place integers/symbols into the relation using << operator.
+The arity and the data type of the variables have to follow the relation "my-rel" correspondingly.  
 `       newTuple << "TestData" << 10; `  
 
 `       rel->insert(newTuple);` :insert tuple into relation <rel-name>  
@@ -88,6 +88,6 @@ Check whether a tuple exists in the relation by using the `contains()` method.
 `       } `  
 `   } `  
 
-Alternatively, the method `size()` indicate the number of tuples in a relation, the method `getSignature()` return
-the attributes type of the relation.
+Alternatively, the method `size()` indicates the number of tuples in a relation, the method `getSignature()` returns
+the attribute type of the relation.
 
