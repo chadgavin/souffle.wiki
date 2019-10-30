@@ -3,7 +3,7 @@ An option to run [SWIG](http://swig.org/) to generate the wrapper files has been
 
 ## SWIG Command Line Option in Souffle
 To run the SWIG command line option in Souffle, run
-`./souffle -s<language> <.dl file>`
+`./souffle -s <language> <.dl file>`
 
 Currently, the languages supported are Java and Python. The language given must be all lowercase.
 
@@ -53,7 +53,6 @@ Run your program to see the outputted CSV files.
 
 ## Supported functions
 `newInstance("<name of .dl file without extension>")`: creates a new instance from a Datalog file
-
 
 `loadAll("<input directory>")`: loads all input relations
 
