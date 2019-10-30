@@ -54,7 +54,7 @@ The arity and the data type of the variables have to follow the relation "my-rel
 
 ### 2.2. Run the program
 
-A Soufflé program is executed invoking the  `run()` method, e.g.., 
+A Soufflé program is executed invoking the  `run()` function, e.g.., 
 
 `   #include "souffle/SouffleInterface.h"`
 
@@ -80,11 +80,11 @@ The current tuple provides stream operators to write data into variables.
 `       } `  
 `   } `  
 
-Alternatively, the method `prog->printAll()` writes the contents of the output relations to their defined destinations. 
+Alternatively, the function `prog->printAll()` writes the contents of the output relations to their defined destinations. 
 
 ### 2.4. Check the existence of tuples in relations
 
-Check whether a tuple exists in relation by using the `contains()` method.
+Check whether a tuple exists in relation by using the `contains()` function.
 
 `   if(souffle::Relation *rel = prog->souffle::getRelation("<my-rel>")) { `  
 `       tuple test(rel); ` : Create a tuple for further checking  
@@ -95,6 +95,6 @@ Check whether a tuple exists in relation by using the `contains()` method.
 `       } `  
 `   } `  
 
-Alternatively, the method `size()` indicates the number of tuples in a relation, the method `getSignature()` returns
+Alternatively, the function `size()` indicates the number of tuples in a relation, the function `getSignature()` returns
 the attribute type of the relation.
 
