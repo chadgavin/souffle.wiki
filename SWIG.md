@@ -7,7 +7,7 @@ To use the SWIG feature, it must be enabled through configuring Soufflé with th
 
 ## SWIG Command Line Option in Soufflé 
 To run the SWIG command line option in Soufflé , run
-`./souffle -s<language> <.dl file>`
+`./souffle -s <language> <.dl file>`
 
 Currently, the languages supported are Java and Python. The language given must be all lowercase.
 
