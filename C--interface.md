@@ -29,7 +29,7 @@ After a Souffle program has been written and stored in a datalog file, a c++ fil
 ### Step 2. Call functions provided in the interface by using this instance
 The functions provided in the interface can be found in SouffleInterface.h file. In this file, there are four classes, tuple, relation, SouffleProgram, and ProgramFactory each with functions that can be called. As mentioned before, variable prog is a pointer to an instance of SouffleProgram. The functions prog can call are the public functions defined in the SouffleProgram class in SouffleInterface.h file. The functions are called by "prog-><function name>". 
 
-### 1. Populate Input Relations
+### 2.1. Populate Input Relations
 There are two ways to populate input relations. 
 
 The first way is through loading data from CSV files and then inserting them to the relations by using loadAll() function. This functionality is executed by invoking the code
@@ -52,7 +52,7 @@ The arity and the data type of the variables have to follow the relation "my-rel
 `   }`  
  
 
-### 2. Run the program
+### 2.2. Run the program
 
 A Soufflé program is executed invoking the  `run()` method, e.g.., 
 
@@ -69,7 +69,7 @@ A Soufflé program is executed invoking the  `run()` method, e.g..,
 `   }`  
 
 
-### 3. Retrieve output relations
+### 2.3. Retrieve output relations
 
 Output relations can be accessed via the container provided by the relation. 
 The current tuple provides stream operators to write data into variables.
@@ -82,7 +82,7 @@ The current tuple provides stream operators to write data into variables.
 
 Alternatively, the method `prog->printAll()` writes the contents of the output relations to their defined destinations. 
 
-### 4. Check the existence of tuples in relations
+### 2.4. Check the existence of tuples in relations
 
 Check whether a tuple exists in relation by using the `contains()` method.
 
