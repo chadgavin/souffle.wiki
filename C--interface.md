@@ -97,4 +97,3 @@ Check whether a tuple exists in relation by using the `contains()` function.
 
 Alternatively, the function `size()` indicates the number of tuples in a relation, the function `getSignature()` returns
 the attribute type of the relation.
-
